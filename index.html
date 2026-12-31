@@ -1,0 +1,2450 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mohamed Karam (MK Dev) — Front-End Developer | Mobile App Developer | IT & Networks Student. Building luxury responsive web experiences, Flutter mobile applications, and interactive digital products."
+    />
+    <meta name="author" content="Mohamed Karam" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#050505" id="metaThemeColor" />
+
+    <!-- Open Graph Metadata (confirmed free Vercel production domain) -->
+    <link rel="canonical" href="https://my-portfolio-kappa-jade-nfuzhjjfzi.vercel.app/" />
+    <meta property="og:site_name" content="Mohamed Karam | MK Dev" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://my-portfolio-kappa-jade-nfuzhjjfzi.vercel.app/" />
+    <meta property="og:title" content="Mohamed Karam | MK Dev — Front-End &amp; Mobile Software Developer" />
+    <meta
+      property="og:description"
+      content="Personal software portfolio of Mohamed Karam (MK Dev) — Front-End &amp; Mobile Software Developer building responsive web platforms, Flutter apps, and interactive digital products."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://my-portfolio-kappa-jade-nfuzhjjfzi.vercel.app/imag/og-preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mohamed Karam | MK Dev — Front-End &amp; Mobile Software Developer portfolio preview" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mohamed Karam | MK Dev — Front-End &amp; Mobile Software Developer" />
+    <meta name="twitter:description" content="Responsive web platforms, Flutter mobile applications, and interactive software products." />
+    <meta name="twitter:image" content="https://my-portfolio-kappa-jade-nfuzhjjfzi.vercel.app/imag/og-preview.jpg" />
+    <meta name="twitter:image:alt" content="Mohamed Karam | MK Dev portfolio preview" />
+
+    <title>Mohamed Karam | MK Dev — Front-End &amp; Mobile Software Developer</title>
+    <link rel="icon" href="imag/logo.jpg" type="image/jpeg" />
+    <link rel="preload" as="font" href="fonts/plus-jakarta-sans.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="font" href="fonts/inter.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="font" href="fonts/cinzel.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" href="imag/optimized/portrait-hero-cutout.webp" imagesrcset="imag/optimized/portrait-hero-cutout-sm.webp 440w, imag/optimized/portrait-hero-cutout-560.webp 560w, imag/optimized/portrait-hero-cutout.webp 812w" imagesizes="(max-width: 640px) 280px, 460px" type="image/webp" fetchpriority="high" />
+
+    <!-- Structured Data (Person + WebSite) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://my-portfolio-kappa-jade-nfuzhjjfzi.vercel.app/#person",
+            "name": "Mohamed Karam",
+            "alternateName": "MK Dev",
+            "url": "https://my-portfolio-kappa-jade-nfuzhjjfzi.vercel.app/",
+            "image": "https://my-portfolio-kappa-jade-nfuzhjjfzi.vercel.app/imag/og-preview.jpg",
+            "jobTitle": "Front-End & Mobile Software Developer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Alexandria",
+              "addressCountry": "EG"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Borg El Arab Technological University"
+            },
+            "sameAs": [
+              "https://github.com/mohamed249k",
+              "https://www.linkedin.com/in/mohamed-elmagraby-777925361",
+              "https://www.instagram.com/mhmdkrm650",
+              "https://x.com/mohamed54267911"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://my-portfolio-kappa-jade-nfuzhjjfzi.vercel.app/#website",
+            "url": "https://my-portfolio-kappa-jade-nfuzhjjfzi.vercel.app/",
+            "name": "Mohamed Karam | MK Dev",
+            "description": "Personal software engineering portfolio of Mohamed Karam (MK Dev) — Front-End & Mobile Software Developer.",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://my-portfolio-kappa-jade-nfuzhjjfzi.vercel.app/#person" }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Early Theme & Aperture Guard (prevents theme flash before first paint) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("mk-theme");
+          var theme = saved === "light" ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.getElementById("metaThemeColor");
+          if (meta) meta.setAttribute("content", theme === "light" ? "#FAF7F0" : "#050505");
+          var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          if (reduced || sessionStorage.getItem("mk-aperture-seen") === "1") {
+            document.documentElement.classList.add("skip-intro");
+          }
+          document.documentElement.classList.add("js-ready");
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Self-hosted SIL OFL Typography declared in styles.css (Cinzel, Plus Jakarta Sans & Inter) -->
+
+    <!-- Font Awesome 6.5.2 (non-render-blocking preload + noscript & offline fallback) -->
+    <link
+      id="faStylesheet"
+      rel="preload"
+      as="style"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+      onload="this.onload=null;this.rel='stylesheet'"
+      onerror="document.documentElement.classList.add('no-fa')"
+    />
+    <noscript>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </noscript>
+
+    <!-- Core Stylesheet (Restored Luxury Obsidian Black & Metallic Gold System) -->
+    <link rel="stylesheet" href="styles.css?v=5.4.5" />
+    <noscript>
+      <style>
+        .aperture-intro, .bg-canvas, .chapter-scrubber { display: none !important; }
+        .reveal, .stagger-item, .line-inner, .hero-reveal, .hero-portrait-img, .portrait-rig, .about-portrait-img, .draw-rule { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+        .arch-runway, .skills-assembly-runway, .lab-atk-runway { height: auto !important; min-height: 0 !important; margin-bottom: 1rem !important; }
+        .arch-sticky, .skills-assembly-sticky, .lab-atk-sticky { position: relative !important; top: 0 !important; height: auto !important; max-height: none !important; min-height: 0 !important; }
+        .projects-cinema-runway { display: none !important; height: 0 !important; margin: 0 !important; }
+        .lab-atk-scene, .lab-atk-caption-slot, .lab-atk-compare, .lab-obs-modes { display: none !important; }
+        .lab-atk-static { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem; }
+        .sp-plane-grid { opacity: 0.2 !important; transform: none !important; }
+        .sp-plane-tag, .sp-flying-bookmark, .b2r-cursor, .flow-pulse, .yam-cmp-divider, .arch-entry-bridge, .br-dim-scrim { display: none !important; }
+        .skills-phone-rig, .sp-plane-front, .sp-plane-mid, .sp-chassis { transform: none !important; }
+      </style>
+    </noscript>
+
+    <!-- GSAP & ScrollTrigger (trusted cdnjs origin; graceful native fallback if unavailable) -->
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <!-- Motion Foundation & Application Logic -->
+    <script defer src="motion.js?v=5.4.5"></script>
+    <script defer src="scripts.js?v=5.4.5"></script>
+    <script defer src="skills-lab.js?v=5.4.5"></script>
+  </head>
+  <body>
+    <!-- First-Visit Split-Aperture Opening (<= 650ms, independent fail-safe if scripts fail) -->
+    <div id="apertureIntro" class="aperture-intro" aria-hidden="true">
+      <div class="aperture-shutter aperture-top"></div>
+      <div class="aperture-shutter aperture-bottom"></div>
+      <div class="aperture-filament"></div>
+      <span class="aperture-monogram">MK</span>
+    </div>
+    <script>
+      (function () {
+        var intro = document.getElementById("apertureIntro");
+        // Independent fail-safe: guarantee loading overlay & sticky runways never freeze content
+        window.setTimeout(function () {
+          if (intro && !intro.classList.contains("is-done")) intro.classList.add("is-done");
+          if (!window.__mkMotionReady) document.documentElement.classList.add("arch-fallback");
+          if (!window.__mkSkillsReady) document.documentElement.classList.add("skills-lab-fallback");
+        }, 1450);
+        window.addEventListener("load", function () {
+          window.setTimeout(function () {
+            try {
+              var fa = document.getElementById("faStylesheet");
+              if (!fa || !fa.sheet || !fa.sheet.cssRules || !fa.sheet.cssRules.length) {
+                document.documentElement.classList.add("no-fa");
+              }
+            } catch (e) {
+              // Cross-origin stylesheet loaded safely when sheet exists
+            }
+          }, 250);
+        });
+      })();
+    </script>
+
+    <!-- Top Hairline Gold Scroll Progress Filament -->
+    <div class="scroll-progress-wrap" aria-hidden="true">
+      <div id="scrollProgress" class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Ambient Sparse Gold Depth Field (subtle, non-distracting, pauses when offscreen/hidden) -->
+    <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Right-Edge Chapter Rail (Desktop >= 1340px, zero content occlusion) -->
+    <aside id="chapterScrubber" class="chapter-scrubber" aria-label="Section progress navigation">
+      <div class="scrubber-track" aria-hidden="true">
+        <div id="scrubberFill" class="scrubber-fill"></div>
+      </div>
+      <ul class="scrubber-list">
+        <li><a href="#home" class="scrubber-node active" data-chapter="home" aria-label="Jump to Home"><span class="node-dot"></span><span class="node-tip">I · Home</span></a></li>
+        <li><a href="#about" class="scrubber-node" data-chapter="about" aria-label="Jump to About"><span class="node-dot"></span><span class="node-tip">II · About</span></a></li>
+        <li><a href="#architecture" class="scrubber-node" data-chapter="architecture" aria-label="Jump to Process"><span class="node-dot"></span><span class="node-tip">III · Process</span></a></li>
+        <li><a href="#skills" class="scrubber-node" data-chapter="skills" aria-label="Jump to Skills"><span class="node-dot"></span><span class="node-tip">IV · Skills</span></a></li>
+        <li><a href="#projects" class="scrubber-node" data-chapter="projects" aria-label="Jump to Projects"><span class="node-dot"></span><span class="node-tip">V · Projects</span></a></li>
+        <li><a href="#certificates" class="scrubber-node" data-chapter="certificates" aria-label="Jump to Certificates"><span class="node-dot"></span><span class="node-tip">VI · Credentials</span></a></li>
+        <li><a href="#contact" class="scrubber-node" data-chapter="contact" aria-label="Jump to Contact"><span class="node-dot"></span><span class="node-tip">VII · Contact</span></a></li>
+      </ul>
+    </aside>
+
+    <!-- Skip to main content for keyboard accessibility -->
+    <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+    <!-- ======================================================================
+         HEADER & NAVIGATION (ORIGINAL MK DEV BRANDING RESTORED)
+    ======================================================================= -->
+    <header class="header" id="header" role="banner">
+      <div class="container nav-wrap">
+        <a href="#home" class="brand" aria-label="MK Dev — Available for Work, home">
+          <div class="brand-logo-frame">
+            <picture>
+              <source srcset="imag/optimized/logo.webp" type="image/webp" />
+              <img src="imag/logo.jpg" alt="MK Dev logo" class="brand-logo" width="42" height="42" />
+            </picture>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">MK <span class="brand-name-gold">Dev</span></span>
+            <span class="brand-badge"><span class="badge-dot"></span> Available for Work</span>
+          </div>
+        </a>
+
+        <nav class="nav" id="primaryNav" aria-label="Main navigation">
+          <ul class="nav-list" id="navList">
+            <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+            <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+            <li><a href="#architecture" class="nav-link" data-section="architecture">Process</a></li>
+            <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+            <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+            <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            <li class="mobile-cv-item">
+              <a href="My_CV/Mohamed_Karam_CV.pdf" class="btn btn-primary btn-small cv-btn" download aria-label="Download CV (Mohamed Karam PDF)">
+                <i class="fas fa-file-arrow-down" aria-hidden="true"></i>
+                <span>Download CV</span>
+              </a>
+            </li>
+          </ul>
+          <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        </nav>
+
+        <div class="header-actions">
+          <button class="theme-toggle" type="button" aria-label="Toggle dark and light mode" title="Toggle theme">
+            <i class="fas fa-moon" aria-hidden="true"></i>
+          </button>
+          <a href="My_CV/Mohamed_Karam_CV.pdf" class="btn btn-gold-outline btn-small desktop-cv-btn magnetic" download aria-label="Download CV (Mohamed Karam PDF)">
+            <i class="fas fa-file-arrow-down" aria-hidden="true"></i>
+            <span>Download CV</span>
+          </a>
+          <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ======================================================================
+         MAIN CONTENT AREA
+    ======================================================================= -->
+    <main id="mainContent">
+      <!-- ------------------------------------------------------------------
+           CHAPTER I — CINEMATIC OBSIDIAN & GOLD HERO
+      ------------------------------------------------------------------- -->
+      <section id="home" class="hero" aria-labelledby="heroTitle">
+        <!-- Layered Studio Backdrop (zero box, pure light, depth & engraved gold geometry) -->
+        <div class="hero-backdrop" aria-hidden="true">
+          <div class="hero-studio-light"></div>
+          <div class="hero-grain"></div>
+          <div class="hero-horizon-line"></div>
+          <div class="hero-watermark" id="heroWatermark">MK</div>
+
+          <!-- Precision Engraved Champagne-Gold Eclipse Rig (behind portrait shoulders) -->
+          <div class="hero-eclipse" id="heroEclipse">
+            <svg viewBox="0 0 680 680" class="eclipse-svg" fill="none">
+              <defs>
+                <linearGradient id="mkGoldArc" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FBF4DE" stop-opacity="0.78" />
+                  <stop offset="35%" stop-color="#D6B56D" stop-opacity="0.52" />
+                  <stop offset="70%" stop-color="#C49A45" stop-opacity="0.16" />
+                  <stop offset="100%" stop-color="#A8812F" stop-opacity="0.02" />
+                </linearGradient>
+                <linearGradient id="mkGoldRingSoft" x1="100%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#F0D99A" stop-opacity="0.34" />
+                  <stop offset="50%" stop-color="#D6B56D" stop-opacity="0.08" />
+                  <stop offset="100%" stop-color="#D6B56D" stop-opacity="0.22" />
+                </linearGradient>
+              </defs>
+              <!-- Outer fine segmented architectural ring -->
+              <circle cx="340" cy="340" r="306" stroke="url(#mkGoldRingSoft)" stroke-width="0.9" stroke-dasharray="140 24 38 24 220 24" />
+              <!-- Primary luminous crescent arc -->
+              <circle cx="340" cy="340" r="264" stroke="url(#mkGoldArc)" stroke-width="1.35" />
+              <!-- Subtle inner reference ring -->
+              <circle cx="340" cy="340" r="218" stroke="currentColor" stroke-opacity="0.11" stroke-width="0.8" />
+              <!-- Cardinal precision ticks -->
+              <line x1="340" y1="22" x2="340" y2="42" stroke="#D6B56D" stroke-opacity="0.55" stroke-width="1" />
+              <line x1="340" y1="638" x2="340" y2="658" stroke="#D6B56D" stroke-opacity="0.35" stroke-width="1" />
+              <line x1="22" y1="340" x2="42" y2="340" stroke="#D6B56D" stroke-opacity="0.45" stroke-width="1" />
+              <line x1="638" y1="340" x2="658" y2="340" stroke="#D6B56D" stroke-opacity="0.45" stroke-width="1" />
+              <!-- Orbital micro-marker -->
+              <circle cx="527" cy="153" r="3.2" fill="#F0D99A" fill-opacity="0.85" />
+              <circle cx="153" cy="527" r="2" fill="#D6B56D" fill-opacity="0.5" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="container hero-stage">
+          <div class="hero-layout">
+            <!-- Left: Monumental Editorial Typography & Identity -->
+            <div class="hero-copy" id="heroCopy">
+              <div class="hero-eyebrow hero-reveal">
+                <span class="eyebrow-roman">CHAPTER I</span>
+                <span class="eyebrow-sep" aria-hidden="true"></span>
+                <span class="eyebrow-name"><span class="pulse-gold-dot"></span> MK DEV · MOHAMED KARAM</span>
+                <span class="eyebrow-loc"><i class="fas fa-location-dot" aria-hidden="true"></i> Alexandria, Egypt</span>
+              </div>
+
+              <h1 id="heroTitle" class="hero-title">
+                <span class="line-mask"><span class="line-inner">Front-End &amp; Mobile</span></span>
+                <span class="line-mask"><span class="line-inner hero-gold-text">Software Developer</span></span>
+              </h1>
+
+              <p class="hero-role hero-reveal">
+                <span class="role-rule" aria-hidden="true"></span>
+                <span>Software Track · Borg El Arab Technological University</span>
+              </p>
+
+              <p class="hero-lead hero-reveal">
+                Engineering high-performance web applications and cross-platform mobile experiences with Flutter &amp; Dart. Transforming complex technical challenges into clean, accessible, and visually captivating digital products.
+              </p>
+
+              <ul class="hero-focus-list hero-reveal" aria-label="Core competencies">
+                <li>Web Applications</li>
+                <li>Flutter &amp; Dart</li>
+                <li>UI / UX Engineering</li>
+                <li>Linux &amp; Security</li>
+                <li>AI Workflows</li>
+              </ul>
+
+              <div class="hero-actions hero-reveal">
+                <a href="#projects" class="btn btn-primary btn-hero-cta magnetic">
+                  <span>Explore Featured Work</span>
+                  <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
+                <a href="My_CV/Mohamed_Karam_CV.pdf" class="btn btn-gold-outline magnetic" download aria-label="Download CV (Mohamed Karam PDF)">
+                  <i class="fas fa-file-arrow-down" aria-hidden="true"></i>
+                  <span>Download CV</span>
+                </a>
+                <a href="#contact" class="hero-text-link magnetic">
+                  <span>Get In Touch</span>
+                  <span class="text-link-line" aria-hidden="true"></span>
+                </a>
+              </div>
+
+              <div class="social-links hero-socials hero-reveal" aria-label="Social media and professional channels">
+                <a href="https://github.com/mohamed249k" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/mohamed-elmagraby-777925361" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn">
+                  <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+                <a href="https://wa.me/201017325592" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Contact" title="WhatsApp">
+                  <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/mhmdkrm650" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile" title="Instagram">
+                  <i class="fab fa-instagram" aria-hidden="true"></i>
+                </a>
+                <a href="https://x.com/mohamed54267911" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter Profile" title="X / Twitter">
+                  <svg class="x-logo-svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right: Art-Directed Borderless Cutout Portrait (0% box, 0% badge overlap) -->
+            <div class="hero-portrait-col">
+              <div class="portrait-rig" id="heroPortraitRig">
+                <div class="portrait-rim-glow" aria-hidden="true"></div>
+                <div class="portrait-orbit-label" aria-hidden="true">MK · 2027</div>
+                <div class="portrait-mask-wrap">
+                  <picture>
+                    <source srcset="imag/optimized/portrait-hero-cutout-sm.webp 440w, imag/optimized/portrait-hero-cutout-560.webp 560w, imag/optimized/portrait-hero-cutout.webp 812w" sizes="(max-width: 640px) 280px, 460px" type="image/webp" />
+                    <img
+                      src="imag/portrait-hero-cutout.png"
+                      alt="Mohamed Karam — Front-End and Mobile Software Developer"
+                      class="hero-portrait-img"
+                      width="812"
+                      height="1088"
+                      loading="eager"
+                      fetchpriority="high"
+                      decoding="sync"
+                    />
+                  </picture>
+                </div>
+                <div class="portrait-ground-shadow" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Architectural Baseline Ledger (keeps portrait 100% unobstructed on ALL screens) -->
+          <div class="hero-ledger hero-reveal">
+            <div class="ledger-specs">
+              <div class="ledger-item">
+                <span class="ledger-num">01</span>
+                <div class="ledger-text">
+                  <strong>Flutter &amp; Dart</strong>
+                  <small>Mobile &amp; Responsive Web</small>
+                </div>
+              </div>
+              <span class="ledger-divider" aria-hidden="true"></span>
+              <div class="ledger-item">
+                <span class="ledger-num">02</span>
+                <div class="ledger-text">
+                  <strong>Front-End Engineering</strong>
+                  <small>Production Web Systems</small>
+                </div>
+              </div>
+            </div>
+
+            <a href="#about" class="scroll-filament-link" aria-label="Scroll to explore About section">
+              <span class="scroll-filament-text">SCROLL TO EXPLORE</span>
+              <span class="scroll-filament-track" aria-hidden="true">
+                <span class="scroll-filament-drop"></span>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bottom Handoff Vignette merging seamlessly into About -->
+        <div class="hero-handoff-scrim" id="heroHandoffScrim" aria-hidden="true"></div>
+      </section>
+
+      <!-- ------------------------------------------------------------------
+           CHAPTER II — ABOUT & PROFESSIONAL IDENTITY (UNIFIED STUDIO PORTRAIT)
+      ------------------------------------------------------------------- -->
+      <section id="about" class="section about" aria-labelledby="aboutTitle">
+        <div class="container">
+          <div class="section-header-split reveal">
+            <div>
+              <p class="section-tag"><span class="tag-roman">II</span> <span class="tag-line"></span> Professional Background</p>
+              <h2 id="aboutTitle">Engineering Web, Mobile &amp; <span class="gold-gradient-text">Technical Systems</span></h2>
+            </div>
+            <p class="section-header-note">
+              Fourth-year IT student focusing on reliable interfaces, clean architecture, and practical software delivery.
+            </p>
+          </div>
+          <div class="section-rule draw-rule" aria-hidden="true"></div>
+
+          <div class="about-grid">
+            <div class="about-media reveal">
+              <figure class="about-studio-rig" id="aboutPortraitRig">
+                <div class="about-rim-glow" aria-hidden="true"></div>
+                <svg class="about-eclipse-arc" viewBox="0 0 420 420" fill="none" aria-hidden="true">
+                  <circle cx="210" cy="210" r="176" stroke="url(#aboutArcGrad)" stroke-width="1" stroke-dasharray="140 16 28 16" opacity="0.58" />
+                  <circle cx="210" cy="210" r="154" stroke="rgba(214, 181, 109, 0.22)" stroke-width="0.75" />
+                  <line x1="210" y1="22" x2="210" y2="42" stroke="#D6B56D" stroke-width="1" opacity="0.65" />
+                  <line x1="210" y1="378" x2="210" y2="398" stroke="#D6B56D" stroke-width="1" opacity="0.65" />
+                  <defs>
+                    <linearGradient id="aboutArcGrad" x1="0" y1="0" x2="420" y2="420" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#F0D99A" stop-opacity="0.85" />
+                      <stop offset="55%" stop-color="#C49A45" stop-opacity="0.32" />
+                      <stop offset="100%" stop-color="#D6B56D" stop-opacity="0.06" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <div class="about-portrait-mask">
+                  <picture>
+                    <source srcset="imag/optimized/portrait-hero-cutout-sm.webp 440w, imag/optimized/portrait-hero-cutout-560.webp 560w, imag/optimized/portrait-hero-cutout.webp 812w" sizes="(max-width: 640px) 280px, 460px" type="image/webp" />
+                    <img
+                      src="imag/portrait-hero-cutout.png"
+                      alt="Mohamed Karam — Front-End and Mobile Software Developer"
+                      class="about-portrait-img"
+                      width="812"
+                      height="1088"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                </div>
+                <figcaption class="about-studio-caption">
+                  <span class="caption-name">Mohamed Karam</span>
+                  <span class="caption-sep" aria-hidden="true">·</span>
+                  <span class="caption-loc">Alexandria, Egypt</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="about-copy-col">
+              <div class="about-copy stagger-group">
+                <p class="stagger-item">
+                  I am <strong>Mohamed Karam</strong> (known professionally as <strong>MK Dev</strong>), a fourth-year Information Technology student at <strong>Borg El Arab Technological University</strong> (College of Technology of Industry and Energy), specializing in the <strong>Software Development Track</strong>.
+                </p>
+                <p class="stagger-item">
+                  My engineering focus bridges <strong>modern front-end web development</strong> and <strong>cross-platform mobile app development</strong> using <strong>Flutter and Dart</strong>. I design and build production-grade web applications, commercial storefronts, interactive educational engines, and practical productivity utilities.
+                </p>
+                <p class="stagger-item">
+                  Having delivered independent client work—including the complete responsive platform for <em>Asmak Shaaban</em> restaurant—and developed standalone Android APKs in Flutter with state management (Provider), I combine modern UI/UX design with strong technical foundations in <strong>Linux server administration (Red Hat)</strong>, <strong>CCNA networking concepts</strong>, <strong>relational databases</strong>, and <strong>AI-accelerated engineering workflows</strong>.
+                </p>
+              </div>
+
+              <div class="about-highlight-grid stagger-group">
+                <div class="highlight-card spotlight-card stagger-item">
+                  <span class="card-index">01</span>
+                  <div class="highlight-number"><span class="count-num" data-target="4">4</span><small>th</small></div>
+                  <div class="highlight-info">
+                    <strong>Year Software Track</strong>
+                    <span>Borg El Arab Tech Univ</span>
+                  </div>
+                </div>
+
+                <div class="highlight-card spotlight-card stagger-item">
+                  <span class="card-index">02</span>
+                  <div class="highlight-number"><span class="count-num" data-target="40">40</span><small>+</small></div>
+                  <div class="highlight-info">
+                    <strong>Documented Projects</strong>
+                    <span>Web, Mobile &amp; Systems</span>
+                  </div>
+                </div>
+
+                <div class="highlight-card spotlight-card stagger-item">
+                  <span class="card-index">03</span>
+                  <div class="highlight-number"><span class="count-num" data-target="6">6</span></div>
+                  <div class="highlight-info">
+                    <strong>Accredited Credentials</strong>
+                    <span>ITI Mahara-Tech Certified</span>
+                  </div>
+                </div>
+
+                <div class="highlight-card spotlight-card stagger-item">
+                  <span class="card-index">04</span>
+                  <div class="highlight-number"><span class="count-num" data-target="100">100</span><small>%</small></div>
+                  <div class="highlight-info">
+                    <strong>Code Craftsmanship</strong>
+                    <span>Clean Architecture &amp; UX</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Placeholder note: Phase 3 will rebuild #architecture, #skills, #projects & #certificates;
+           Phase 4 will add #cyber-lab and rebuild #contact & footer.
+           Existing working sections are preserved cleanly below in restored black-and-gold styling. -->
+      <!-- ------------------------------------------------------------------
+           CHAPTER III — FROM BLUEPRINT TO REALITY V2.1 (MA3ARF × YAM SEAFOOD)
+      ------------------------------------------------------------------- -->
+      <section id="architecture" class="section arch-section" aria-labelledby="archTitle">
+        <div class="arch-runway" id="archRunway">
+          <div class="arch-sticky" id="archSticky">
+            <!-- Restrained Obsidian Studio Lighting (pure radial gradients — zero blur lag) -->
+            <div class="b2r-backdrop" aria-hidden="true">
+              <div class="b2r-spot b2r-spot-key" id="b2rSpotKey"></div>
+              <div class="b2r-spot b2r-spot-rim" id="b2rSpotRim"></div>
+              <div class="b2r-vignette"></div>
+              <div class="b2r-horizon"></div>
+            </div>
+
+            <div class="b2r-shell container">
+              <!-- Compact Top Director Header -->
+              <header class="b2r-top-hud">
+                <div class="b2r-title-group">
+                  <p class="section-tag"><span class="tag-roman">III</span> <span class="tag-line"></span> Engineering Process</p>
+                  <h2 id="archTitle" class="arch-main-title">
+                    From Blueprint to <em class="gold-gradient-text">Reality</em>
+                  </h2>
+                </div>
+
+                <div class="b2r-top-right">
+                  <div class="b2r-chapter-pill" aria-live="polite">
+                    <span class="b2r-dot" aria-hidden="true"></span>
+                    <span id="archStepReadout">01 / 04 · BLUEPRINT</span>
+                  </div>
+                  <div class="b2r-scroll-cue" id="b2rScrollCue" aria-hidden="true">
+                    <span>SCROLL TO EXPLORE</span>
+                    <i class="b2r-scroll-line"><b></b></i>
+                  </div>
+                </div>
+              </header>
+
+              <!-- Core Spatial Cinema Layout -->
+              <div class="b2r-layout">
+                <!-- Left (Desktop) / Lower (Mobile): Concise Editorial Narrative -->
+                <div class="b2r-narrative">
+                  <span class="b2r-ghost-num" id="b2rGhostNum" aria-hidden="true">01</span>
+
+                  <div class="arch-slides" id="archSlides">
+                    <article class="arch-slide is-active" data-stage="0">
+                      <span class="stage-code">01 — ARCHITECTURAL BLUEPRINT</span>
+                      <h3>Structure Before <em class="gold-gradient-text">Surface</em></h3>
+                      <p>
+                        <span class="arch-desc-full">Every product starts with exact geometry. Before writing application logic, I map semantic hierarchies, responsive grids, and accessibility so web and mobile interfaces stay effortless.</span>
+                        <span class="arch-desc-short">Mapping semantic hierarchies, grids, and accessibility before coding web and mobile interfaces.</span>
+                      </p>
+                      <ul class="stage-pills">
+                        <li>HTML5 Semantics</li>
+                        <li>CSS Grid &amp; Flexbox</li>
+                        <li>Figma Prototyping</li>
+                        <li>WCAG Accessibility</li>
+                      </ul>
+                    </article>
+
+                    <article class="arch-slide" data-stage="1" aria-hidden="true">
+                      <span class="stage-code">02 — MA3ARF · EDUCATIONAL PLATFORM</span>
+                      <h3>Interactive <em class="gold-gradient-text">Learning Software</em></h3>
+                      <p>
+                        <span class="arch-desc-full">Authentic <strong>Ma3arf</strong> screens come alive from desktop web into an Android app on Google Play — demonstrating Arabic RTL UX, modular state, and interactive quiz flows.</span>
+                        <span class="arch-desc-short">Authentic <strong>Ma3arf</strong> web and Google Play Android screens showcasing Arabic RTL UX and quiz flows.</span>
+                      </p>
+                      <ul class="stage-pills">
+                        <li>Web &amp; Android</li>
+                        <li>Arabic RTL UI</li>
+                        <li>Offline Storage</li>
+                        <li>Google Play Live</li>
+                      </ul>
+                    </article>
+
+                    <article class="arch-slide" data-stage="2" aria-hidden="true">
+                      <span class="stage-code">03 — YAM SEAFOOD · E-COMMERCE</span>
+                      <h3>Commercial <em class="gold-gradient-text">Storefront Craft</em></h3>
+                      <p>
+                        <span class="arch-desc-full">My official seafood store, <strong>YAM Seafood</strong>, captured from live desktop &amp; mobile views — featuring product discovery, weight-to-price variant updates, and Before/After packaging reveal.</span>
+                        <span class="arch-desc-short">Official <strong>YAM Seafood</strong> store — live desktop &amp; mobile views, weight-price variants, and Before/After UX.</span>
+                      </p>
+                      <ul class="stage-pills">
+                        <li>Responsive Storefront</li>
+                        <li>Weight Variants</li>
+                        <li>Before / After UX</li>
+                        <li>Bilingual EN / AR</li>
+                      </ul>
+                    </article>
+
+                    <article class="arch-slide" data-stage="3" aria-hidden="true">
+                      <span class="stage-code">04 — SYSTEM ARCHITECTURE</span>
+                      <h3>Behind the <em class="gold-gradient-text">Experience</em></h3>
+                      <p>
+                        <span class="arch-desc-full">A conceptual view connecting both products to full-stack fundamentals: user actions flow through state, APIs, relational data, and Linux networking before updating the screen.</span>
+                        <span class="arch-desc-short">Conceptual link from UI to state, APIs, SQL databases, and Linux networking fundamentals.</span>
+                      </p>
+                      <ul class="stage-pills">
+                        <li>Red Hat Linux</li>
+                        <li>MySQL &amp; SQL</li>
+                        <li>CCNA &amp; Security</li>
+                        <li>Git &amp; Live Deploy</li>
+                      </ul>
+                    </article>
+                  </div>
+                </div>
+
+                <!-- Dominant Open-Air 3D Cinema Stage -->
+                <div class="b2r-stage" id="b2rStage" aria-hidden="true">
+                  <div class="b2r-camera" id="b2rCamera">
+
+                    <!-- Origin Ignition Point & Axis Rays -->
+                    <div class="b2r-origin" id="b2rOrigin">
+                      <span class="origin-ray ray-h"></span>
+                      <span class="origin-ray ray-v"></span>
+                      <span class="origin-spark"></span>
+                    </div>
+
+                    <!-- ═══ ACT 01: PERSPECTIVE BLUEPRINT ═══ -->
+                    <div class="b2r-blueprint-floor" id="b2rBlueprintFloor">
+                      <svg viewBox="0 0 640 410" class="b2r-svg" fill="none">
+                        <defs>
+                          <radialGradient id="b2rGridFade" cx="50%" cy="50%" r="54%">
+                            <stop offset="0%" stop-color="#D6B56D" stop-opacity="0.16" />
+                            <stop offset="65%" stop-color="#D6B56D" stop-opacity="0.04" />
+                            <stop offset="100%" stop-color="#D6B56D" stop-opacity="0" />
+                          </radialGradient>
+                        </defs>
+                        <rect width="640" height="410" fill="url(#b2rGridFade)" />
+                        <g stroke="rgba(214,181,109,0.22)" stroke-width="0.75">
+                          <path class="bp-draw" pathLength="1" d="M48 40V370M93 40V370M139 40V370M184 40V370M229 40V370M275 40V370M320 40V370M365 40V370M411 40V370M456 40V370M501 40V370M547 40V370M592 40V370" />
+                          <path class="bp-draw" pathLength="1" d="M48 64H592M48 126H592M48 188H592M48 250H592M48 312H592M48 370H592" />
+                        </g>
+                        <circle class="bp-draw" pathLength="1" cx="320" cy="205" r="158" stroke="rgba(240,217,154,0.2)" stroke-width="0.8" stroke-dasharray="10 8" />
+                        <path class="bp-draw" pathLength="1" d="M48 26H592M48 19V33M592 19V33" stroke="#D6B56D" stroke-width="1" />
+                        <text x="54" y="18" fill="#F0D99A" font-size="8.5" font-family="Plus Jakarta Sans, sans-serif" letter-spacing="2">000</text>
+                        <text x="278" y="18" fill="#F0D99A" font-size="8.5" font-family="Plus Jakarta Sans, sans-serif" letter-spacing="2.2">12-COL GRID</text>
+                        <text x="568" y="18" fill="#F0D99A" font-size="8.5" font-family="Plus Jakarta Sans, sans-serif" letter-spacing="2">1440</text>
+                        <text x="54" y="392" fill="#D6B56D" font-size="8.5" font-family="Plus Jakarta Sans, sans-serif" letter-spacing="2">RTL · COMMERCE · WCAG AA</text>
+                        <path d="M42 40H56M49 33V47M584 40H598M591 33V47M42 370H56M49 363V377M584 370H598M591 363V377" stroke="#F0D99A" stroke-width="1.1" opacity="0.7" />
+                      </svg>
+                    </div>
+
+                    <!-- Multi-Depth Wireframe Skeleton Layers -->
+                    <div class="b2r-wire-rig" id="b2rWireRig">
+                      <div class="b2r-wire-layer wl-1" id="b2rWire1">
+                        <svg viewBox="0 0 560 350" class="b2r-svg" fill="none">
+                          <rect class="wf-draw" pathLength="1" x="2" y="2" width="556" height="346" rx="14" stroke="#D6B56D" stroke-width="1.5" />
+                          <rect class="wf-draw" pathLength="1" x="14" y="14" width="532" height="34" rx="7" stroke="#F0D99A" stroke-width="1" stroke-dasharray="5 4" />
+                          <circle class="wf-draw" pathLength="1" cx="280" cy="90" r="24" stroke="#F0D99A" stroke-width="1.2" />
+                        </svg>
+                      </div>
+                      <div class="b2r-wire-layer wl-2" id="b2rWire2">
+                        <svg viewBox="0 0 560 350" class="b2r-svg" fill="none">
+                          <rect class="wf-draw" pathLength="1" x="146" y="128" width="268" height="22" rx="6" stroke="#F0D99A" stroke-width="1.2" stroke-dasharray="4 4" />
+                          <rect class="wf-draw" pathLength="1" x="96" y="166" width="368" height="92" rx="12" stroke="#D6B56D" stroke-width="1.35" />
+                          <rect class="wf-draw" pathLength="1" x="196" y="274" width="76" height="38" rx="8" stroke="#D6B56D" stroke-width="1" />
+                          <rect class="wf-draw" pathLength="1" x="288" y="274" width="76" height="38" rx="8" stroke="#D6B56D" stroke-width="1" />
+                          <rect class="wf-draw" pathLength="1" x="210" y="320" width="140" height="20" rx="10" stroke="#F0D99A" stroke-width="1.3" />
+                        </svg>
+                      </div>
+                    </div>
+
+                    <!-- ═══ PROJECT 01: MA3ARF DESKTOP BROWSER ═══ -->
+                    <div class="b2r-browser-rig" id="b2rBrowserRig">
+                      <div class="b2r-browser" id="b2rBrowser">
+                        <div class="br-edge-rim"></div>
+                        <div class="br-topbar">
+                          <span class="br-lights"><i></i><i></i><i></i></span>
+                          <span class="br-url-bar">
+                            <svg width="9" height="9" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1a4 4 0 0 0-4 4v2H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-1V5a4 4 0 0 0-4-4zm2 6H6V5a2 2 0 1 1 4 0v2z"/></svg>
+                            <span id="brUrlLabel">mohamed249k.github.io/Ma3arf</span>
+                          </span>
+                          <span class="br-live-tag">MA3ARF · WEB</span>
+                        </div>
+
+                        <div class="br-screen">
+                          <picture class="br-shot br-shot-home" id="brShotHome">
+                            <source srcset="imag/optimized/project-screenshots__ma3arf-live.webp" type="image/webp" />
+                            <img src="imag/project-screenshots/ma3arf-live.png" alt="Ma3arf Islamic Web Application Home" width="1024" height="640" loading="lazy" decoding="async" />
+                          </picture>
+                          <picture class="br-shot br-shot-quiz" id="brShotQuiz">
+                            <source srcset="imag/optimized/arch-showcase__ma3arf-web-quiz.webp" type="image/webp" />
+                            <img src="imag/arch-showcase/ma3arf-web-quiz.png" alt="Ma3arf Interactive Quiz Configuration Screen" width="1014" height="640" loading="lazy" decoding="async" />
+                          </picture>
+
+                          <div class="br-glass-sheen" id="brGlassSheen"></div>
+                          <div class="br-reflow-line" id="brReflowLine"></div>
+                          <div class="br-dim-scrim" id="brDimScrim"></div>
+
+                          <div class="b2r-cursor" id="b2rCursor">
+                            <span class="cursor-ripple" id="cursorRipple"></span>
+                            <svg viewBox="0 0 20 20" width="18" height="18" fill="none">
+                              <path d="M3 2L17 9.5L10.5 11.2L8.8 17.5L3 2Z" fill="#FBF4DE" stroke="#080705" stroke-width="1.25" />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="b2r-shadow br-shadow" id="brShadow"></div>
+                    </div>
+
+                    <!-- Curved Gold Transition Ribbon (Ma3arf Web -> Android) -->
+                    <svg class="b2r-bridge-svg" id="b2rBridgeSvg" viewBox="0 0 640 410" fill="none">
+                      <path class="bridge-draw" pathLength="1" d="M210 225 C285 225, 315 190, 385 190" stroke="#D6B56D" stroke-width="1.4" stroke-dasharray="6 5" />
+                      <circle id="bridgeDot" cx="210" cy="225" r="3.5" fill="#FBF4DE" />
+                    </svg>
+
+                    <!-- ═══ PROJECT 01: MA3ARF 3D ANDROID SMARTPHONE ═══ -->
+                    <div class="b2r-phone-rig" id="b2rPhoneRig">
+                      <div class="b2r-phone-3d" id="b2rPhone3d">
+                        <div class="ph-slice ph-back">
+                          <span class="ph-back-mark">MK</span>
+                        </div>
+                        <div class="ph-slice ph-mid-1"></div>
+                        <div class="ph-slice ph-mid-2"></div>
+                        <div class="ph-slice ph-mid-3"></div>
+                        <div class="ph-side-btn btn-vol-u"></div>
+                        <div class="ph-side-btn btn-vol-d"></div>
+                        <div class="ph-side-btn btn-pwr"></div>
+
+                        <div class="ph-front">
+                          <div class="ph-oled ph-oled-ma3arf">
+                            <span class="ph-top-strip ph-top-ma3arf" aria-hidden="true">
+                              <span class="ph-pill-island">
+                                <span class="ph-pill-lens"></span>
+                              </span>
+                            </span>
+                            <div class="ph-screen-area ph-screen-ma3arf">
+                              <div class="ph-media-frame ph-media-ma3arf">
+                                <picture class="ph-shot ph-shot-home" id="phShotHome">
+                                  <source srcset="imag/optimized/arch-showcase__ma3arf-mobile-home.webp" type="image/webp" />
+                                  <img src="imag/arch-showcase/ma3arf-mobile-home.png" alt="Ma3arf Android Mobile Home Screen" width="474" height="1024" loading="lazy" decoding="async" />
+                                </picture>
+                                <picture class="ph-shot ph-shot-quiz" id="phShotQuiz">
+                                  <source srcset="imag/optimized/arch-showcase__ma3arf-mobile-quiz.webp" type="image/webp" />
+                                  <img src="imag/arch-showcase/ma3arf-mobile-quiz.png" alt="Ma3arf Android Interactive Quiz Screen" width="474" height="1024" loading="lazy" decoding="async" />
+                                </picture>
+                                <div class="ph-touch-ring ph-touch-ma3arf" id="phTouchRing"></div>
+                              </div>
+                            </div>
+                            <span class="ph-bottom-strip ph-bottom-ma3arf" aria-hidden="true">
+                              <span class="ph-home-ind ph-home-ind-light"></span>
+                            </span>
+                            <div class="ph-glass-glint" id="phGlassGlint"></div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="b2r-phone-caption" id="phCaption">
+                        <span>MA3ARF</span>
+                        <i></i>
+                        <span>ANDROID · GOOGLE PLAY</span>
+                      </div>
+                      <div class="b2r-shadow ph-shadow" id="phShadow"></div>
+                    </div>
+
+                    <!-- ═══ PROJECT 02: YAM SEAFOOD DESKTOP STOREFRONT ═══ -->
+                    <div class="b2r-browser-rig yam-browser-rig" id="yamBrowserRig">
+                      <div class="b2r-browser yam-browser" id="yamBrowser">
+                        <div class="br-edge-rim"></div>
+                        <div class="br-topbar">
+                          <span class="br-lights"><i></i><i></i><i></i></span>
+                          <span class="br-url-bar">
+                            <svg width="9" height="9" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1a4 4 0 0 0-4 4v2H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-1V5a4 4 0 0 0-4-4zm2 6H6V5a2 2 0 1 1 4 0v2z"/></svg>
+                            <span id="yamUrlLabel">yamseafood.com</span>
+                          </span>
+                          <span class="br-live-tag">YAM · E-COMMERCE</span>
+                        </div>
+
+                        <div class="br-screen yam-screen">
+                          <!-- Real YAM Desktop Home -->
+                          <picture class="br-shot yam-shot" id="yamShotHome">
+                            <source srcset="imag/optimized/arch-showcase__yam-desktop-home.webp" type="image/webp" />
+                            <img src="imag/arch-showcase/yam-desktop-home.png" alt="YAM Seafood Official Desktop Homepage" width="1012" height="640" loading="lazy" decoding="async" />
+                          </picture>
+                          <!-- Real YAM Best Sellers Scrolled -->
+                          <picture class="br-shot yam-shot" id="yamShotScrolled">
+                            <source srcset="imag/optimized/arch-showcase__yam-desktop-scrolled.webp" type="image/webp" />
+                            <img src="imag/arch-showcase/yam-desktop-scrolled.png" alt="YAM Seafood Best Sellers Product Grid" width="1012" height="640" loading="lazy" decoding="async" />
+                          </picture>
+                          <!-- Real YAM Collection Page -->
+                          <picture class="br-shot yam-shot" id="yamShotCollection">
+                            <source srcset="imag/optimized/arch-showcase__yam-collection.webp" type="image/webp" />
+                            <img src="imag/arch-showcase/yam-collection.png" alt="YAM Seafood All Products Collection" width="1012" height="640" loading="lazy" decoding="async" />
+                          </picture>
+                          <!-- Real YAM PDP Weight 1 (450 | 500g - EGP 1,750) -->
+                          <picture class="br-shot yam-shot" id="yamShotW1">
+                            <source srcset="imag/optimized/arch-showcase__yam-product-w1.webp" type="image/webp" />
+                            <img src="imag/arch-showcase/yam-product-w1.png" alt="Local Gazzaz Shrimp 450 to 500 gram at EGP 1,750" width="1012" height="640" loading="lazy" decoding="async" />
+                          </picture>
+                          <!-- Real YAM PDP Weight 2 (950 | 1000g - EGP 3,500) -->
+                          <picture class="br-shot yam-shot" id="yamShotW2">
+                            <source srcset="imag/optimized/arch-showcase__yam-product-w2.webp" type="image/webp" />
+                            <img src="imag/arch-showcase/yam-product-w2.png" alt="Local Gazzaz Shrimp 950 to 1000 gram at EGP 3,500" width="1012" height="640" loading="lazy" decoding="async" />
+                          </picture>
+
+                          <!-- Signature Moment: Authentic Before YAM / After YAM Comparison Reveal -->
+                          <div class="yam-compare-frame" id="yamCompareFrame">
+                            <div class="yam-compare-header">
+                              <strong>The Yam Difference</strong>
+                              <span>Queen Mourjan · Packaging Reveal</span>
+                            </div>
+                            <div class="yam-compare-box">
+                              <picture class="yam-cmp-img yam-cmp-before">
+                                <source srcset="imag/optimized/arch-showcase__yam-compare-before.webp" type="image/webp" />
+                                <img src="imag/arch-showcase/yam-compare-before.png" alt="Queen Mourjan Before YAM packaging" width="566" height="456" loading="lazy" decoding="async" />
+                              </picture>
+                              <div class="yam-cmp-after-clip" id="yamCmpClip">
+                                <picture class="yam-cmp-img yam-cmp-after">
+                                  <source srcset="imag/optimized/arch-showcase__yam-compare-after.webp" type="image/webp" />
+                                  <img src="imag/arch-showcase/yam-compare-after.png" alt="Queen Mourjan After YAM vacuum-sealed packaging" width="566" height="456" loading="lazy" decoding="async" />
+                                </picture>
+                              </div>
+                              <div class="yam-cmp-divider" id="yamCmpDivider">
+                                <span class="yam-cmp-knob">&lsaquo;&rsaquo;</span>
+                              </div>
+                            </div>
+                          </div>
+
+                          <div class="br-glass-sheen" id="yamGlassSheen"></div>
+                          <div class="br-dim-scrim" id="yamDimScrim"></div>
+
+                          <!-- Percentage-anchored Pointer for YAM Interactions -->
+                          <div class="b2r-cursor yam-cursor" id="yamCursor">
+                            <span class="cursor-ripple" id="yamCursorRipple"></span>
+                            <svg viewBox="0 0 20 20" width="18" height="18" fill="none">
+                              <path d="M3 2L17 9.5L10.5 11.2L8.8 17.5L3 2Z" fill="#FBF4DE" stroke="#080705" stroke-width="1.25" />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Verified Live Variant Readout Pill (appears during Weight switch) -->
+                      <div class="yam-variant-hud" id="yamVariantHud">
+                        <span class="yam-hud-dot"></span>
+                        <span id="yamHudText">450 | 500g · EGP 1,750 · SKU-0450</span>
+                      </div>
+                      <div class="b2r-shadow br-shadow" id="yamShadow"></div>
+                    </div>
+
+                    <!-- ═══ PROJECT 02: YAM SEAFOOD 3D RESPONSIVE MOBILE ═══ -->
+                    <div class="b2r-phone-rig yam-phone-rig" id="yamPhoneRig">
+                      <div class="b2r-phone-3d" id="yamPhone3d">
+                        <div class="ph-slice ph-back">
+                          <span class="ph-back-mark">YAM</span>
+                        </div>
+                        <div class="ph-slice ph-mid-1"></div>
+                        <div class="ph-slice ph-mid-2"></div>
+                        <div class="ph-slice ph-mid-3"></div>
+                        <div class="ph-side-btn btn-vol-u"></div>
+                        <div class="ph-side-btn btn-vol-d"></div>
+                        <div class="ph-side-btn btn-pwr"></div>
+
+                        <div class="ph-front">
+                          <div class="ph-oled yam-oled">
+                            <span class="ph-top-strip ph-top-yam" aria-hidden="true">
+                              <span class="ph-pill-island">
+                                <span class="ph-pill-lens"></span>
+                              </span>
+                            </span>
+                            <div class="ph-screen-area ph-screen-yam">
+                              <div class="ph-media-frame ph-media-yam">
+                                <picture class="ph-shot" id="yamPhHome">
+                                  <source srcset="imag/optimized/arch-showcase__yam-mobile-home.webp" type="image/webp" />
+                                  <img src="imag/arch-showcase/yam-mobile-home.png" alt="YAM Seafood Responsive Mobile Storefront" width="456" height="1024" loading="lazy" decoding="async" />
+                                </picture>
+                                <picture class="ph-shot" id="yamPhGrid">
+                                  <source srcset="imag/optimized/arch-showcase__yam-mobile-grid.webp" type="image/webp" />
+                                  <img src="imag/arch-showcase/yam-mobile-grid.png" alt="YAM Seafood Mobile Best Sellers Carousel" width="456" height="1024" loading="lazy" decoding="async" />
+                                </picture>
+                                <picture class="ph-shot" id="yamPhProduct">
+                                  <source srcset="imag/optimized/arch-showcase__yam-mobile-product.webp" type="image/webp" />
+                                  <img src="imag/arch-showcase/yam-mobile-product.png" alt="YAM Seafood Mobile Product Detail Page" width="456" height="1024" loading="lazy" decoding="async" />
+                                </picture>
+                                <div class="ph-touch-ring ph-touch-yam" id="yamPhTouch"></div>
+                              </div>
+                            </div>
+                            <span class="ph-bottom-strip ph-bottom-yam" aria-hidden="true">
+                              <span class="ph-home-ind ph-home-ind-dark"></span>
+                            </span>
+                            <div class="ph-glass-glint" id="yamPhGlint"></div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="b2r-phone-caption" id="yamPhCaption">
+                        <span>YAM SEAFOOD</span>
+                        <i></i>
+                        <span>RESPONSIVE WEB</span>
+                      </div>
+                      <div class="b2r-shadow ph-shadow" id="yamPhShadow"></div>
+                    </div>
+
+                    <!-- Continuous Gold Entry Connector (Phone Exit -> Systems Tier 05) -->
+                    <svg class="arch-entry-bridge" id="archEntryBridge" viewBox="0 0 640 410" fill="none" aria-hidden="true">
+                      <path class="entry-bridge-draw" pathLength="1" d="M452 215 C395 215, 360 112, 320 112" stroke="#F0D99A" stroke-width="1.6" stroke-dasharray="6 4" />
+                      <circle id="entryBridgeNode" cx="320" cy="112" r="4" fill="#FBF4DE" />
+                    </svg>
+
+                    <!-- ═══ ACT 04: CONCEPTUAL 5-TIER SYSTEM ARCHITECTURE & DATA FLOW ═══ -->
+                    <div class="b2r-arch-stack" id="b2rArchStack">
+                      <div class="arch-disclaimer" id="archDisclaimer">
+                        <span>CONCEPTUAL SYSTEM ARCHITECTURE</span>
+                      </div>
+
+                      <div class="arch-spine-line" id="archSpineLine">
+                        <span class="flow-pulse flow-down" id="flowDown"></span>
+                        <span class="flow-pulse flow-up" id="flowUp"></span>
+                      </div>
+
+                      <div class="eco-tier tier-1" id="ecoTier5">
+                        <span class="eco-num">05</span>
+                        <div class="eco-text">
+                          <strong>Client Interfaces</strong>
+                          <small>Web Storefronts · Flutter / Android · Responsive UI</small>
+                        </div>
+                        <span class="eco-tag">UI</span>
+                      </div>
+
+                      <div class="eco-tier tier-2" id="ecoTier4">
+                        <span class="eco-num">04</span>
+                        <div class="eco-text">
+                          <strong>Application Logic &amp; State</strong>
+                          <small>Variants · Quiz Engine · Provider / Local Storage</small>
+                        </div>
+                        <span class="eco-tag">STATE</span>
+                      </div>
+
+                      <div class="eco-tier tier-3" id="ecoTier3">
+                        <span class="eco-num">03</span>
+                        <div class="eco-text">
+                          <strong>API Request &amp; Processing</strong>
+                          <small>REST / Fetch · Data Transformation · Response Flow</small>
+                        </div>
+                        <span class="eco-tag">API</span>
+                      </div>
+
+                      <div class="eco-tier tier-4" id="ecoTier2">
+                        <span class="eco-num">02</span>
+                        <div class="eco-text">
+                          <strong>Relational Data Layer</strong>
+                          <small>MySQL Schema · Normalized Tables · Queries</small>
+                        </div>
+                        <span class="eco-tag">SQL</span>
+                      </div>
+
+                      <div class="eco-tier tier-5" id="ecoTier1">
+                        <span class="eco-num">01</span>
+                        <div class="eco-text">
+                          <strong>Infrastructure &amp; Delivery</strong>
+                          <small>Red Hat Linux · CCNA Networking · Security · Git</small>
+                        </div>
+                        <span class="eco-tag">SYS</span>
+                      </div>
+                    </div>
+
+                    <!-- ═══ CINEMATIC FINALE: DUAL-PROJECT DIGITAL ECOSYSTEM ═══ -->
+                    <div class="b2r-finale-ring" id="b2rFinaleRing">
+                      <svg viewBox="0 0 600 600" class="b2r-svg" fill="none">
+                        <circle cx="300" cy="300" r="248" stroke="rgba(214,181,109,0.28)" stroke-width="1" stroke-dasharray="140 24 36 24" />
+                        <circle cx="300" cy="300" r="218" stroke="rgba(240,217,154,0.16)" stroke-width="0.75" />
+                      </svg>
+                    </div>
+                    <div class="b2r-finale-seal" id="b2rFinaleSeal">
+                      <span class="seal-brand">MK</span>
+                      <span class="seal-sep">·</span>
+                      <span class="seal-text">MA3ARF &times; YAM SEAFOOD</span>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+              <!-- Minimal Bottom Chapter Progress Rail -->
+              <footer class="b2r-timeline">
+                <div class="b2r-timeline-meta">
+                  <span class="cine-pct" id="archPctReadout">00%</span>
+                  <span class="b2r-timecode" id="archTimecode">00:00 / 06:00</span>
+                  <div class="cine-step-arrows">
+                    <button type="button" class="cine-arrow-btn" id="archPrevBtn" aria-label="Previous chapter">
+                      <i class="fas fa-arrow-up" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="cine-arrow-btn" id="archNextBtn" aria-label="Next chapter">
+                      <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="mono-chapters arch-tabs" role="tablist" aria-label="Engineering architecture chapters">
+                  <button type="button" class="arch-tab mono-chapter-btn is-active" data-stage-btn="0" role="tab" aria-selected="true">
+                    <span class="chapter-track"><i class="chapter-fill" id="chapterFill0"></i></span>
+                    <span class="chapter-meta"><span class="tab-num">01</span> <span class="tab-name">Blueprint</span></span>
+                  </button>
+                  <button type="button" class="arch-tab mono-chapter-btn" data-stage-btn="1" role="tab" aria-selected="false">
+                    <span class="chapter-track"><i class="chapter-fill" id="chapterFill1"></i></span>
+                    <span class="chapter-meta"><span class="tab-num">02</span> <span class="tab-name">Ma3arf</span></span>
+                  </button>
+                  <button type="button" class="arch-tab mono-chapter-btn" data-stage-btn="2" role="tab" aria-selected="false">
+                    <span class="chapter-track"><i class="chapter-fill" id="chapterFill2"></i></span>
+                    <span class="chapter-meta"><span class="tab-num">03</span> <span class="tab-name">YAM Seafood</span></span>
+                  </button>
+                  <button type="button" class="arch-tab mono-chapter-btn" data-stage-btn="3" role="tab" aria-selected="false">
+                    <span class="chapter-track"><i class="chapter-fill" id="chapterFill3"></i></span>
+                    <span class="chapter-meta"><span class="tab-num">04</span> <span class="tab-name">Systems</span></span>
+                  </button>
+                </div>
+              </footer>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <!-- ------------------------------------------------------------------
+           04. SKILLS — 3-PLANE DIMENSIONAL PHONE ASSEMBLY + RTL + BOOKMARK
+      ------------------------------------------------------------------- -->
+      <section id="skills" class="section skills" aria-labelledby="skillsTitle">
+        <div class="container">
+          <div id="skillsAssemblyRunway" class="skills-assembly-runway">
+            <div class="skills-assembly-sticky">
+              <div class="skills-assembly-grid">
+                <!-- Left Copy & Active Skill Focus -->
+                <div class="skills-assembly-copy">
+                  <p class="section-tag"><span class="tag-roman">IV</span> <span class="tag-line"></span> Engineering Craft</p>
+                  <h2 id="skillsTitle">Skills in <em class="gold-gradient-text">action</em></h2>
+
+                  <ol class="skills-beat-rail" aria-label="Live interface sequence">
+                    <li class="skills-beat-tag is-active" data-sbeat="0">
+                      <span class="sb-num">01</span>
+                      <span>Layout grid &amp; component layers</span>
+                    </li>
+                    <li class="skills-beat-tag" data-sbeat="1">
+                      <span class="sb-num">02</span>
+                      <span>Arabic RTL mirror &amp; alignment</span>
+                    </li>
+                    <li class="skills-beat-tag" data-sbeat="2">
+                      <span class="sb-num">03</span>
+                      <span>Saved bookmark state</span>
+                    </li>
+                  </ol>
+
+                  <div class="skills-live-chips" aria-label="Active skills">
+                    <span class="skills-live-chip is-active" data-sbeat="0">Semantic HTML</span>
+                    <span class="skills-live-chip" data-sbeat="0">CSS Grid</span>
+                    <span class="skills-live-chip" data-sbeat="1">Flutter &amp; Dart</span>
+                    <span class="skills-live-chip" data-sbeat="1">Arabic RTL</span>
+                    <span class="skills-live-chip" data-sbeat="2">Client State</span>
+                    <span class="skills-live-chip" data-sbeat="2">REST APIs</span>
+                  </div>
+
+                  <p class="skills-lead-note">
+                    Watch the layout assemble, switch to Arabic and save a lesson. Illustrative tablet UI showing how structure, RTL alignment, and state connect.
+                  </p>
+                </div>
+
+                <!-- Right: Refined Dimensional 3-Plane Portrait Tablet Rig -->
+                <div class="skills-phone-stage" aria-label="Interactive tablet assembly demonstration">
+                  <div class="skills-phone-viewport">
+                    <div id="skillsPhoneRig" class="skills-phone-rig">
+                      <!-- Shared Single Graphite Tablet Chassis with Champagne Bevel & Long-Edge Camera -->
+                      <div id="spChassis" class="sp-chassis" aria-hidden="true">
+                        <span class="sp-chassis-cam"></span>
+                        <span class="sp-chassis-glare"></span>
+                      </div>
+
+                      <!-- BACK PLANE: Crisp Layout Grid ONLY -->
+                      <div id="spPlaneGrid" class="sp-plane sp-plane-grid" aria-hidden="true">
+                        <span class="sp-plane-tag">01 · GRID</span>
+                        <div class="sp-grid-cols"><i></i><i></i><i></i><i></i></div>
+                        <div class="sp-grid-rows"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                      </div>
+
+                      <!-- MIDDLE PLANE: Component Surfaces ONLY (no text or icons) -->
+                      <div id="spPlaneMid" class="sp-plane sp-plane-mid" aria-hidden="true">
+                        <span class="sp-plane-tag">02 · SURFACES</span>
+                        <div class="sp-surf sp-surf-top"></div>
+                        <div class="sp-surf sp-surf-hero"></div>
+                        <div class="sp-surf sp-surf-row"></div>
+                        <div class="sp-surf sp-surf-nav"></div>
+                      </div>
+
+                      <!-- FRONT PLANE: ONE Bilingual Lesson ("Responsive layouts" / "تخطيطات متجاوبة") -->
+                      <div id="spPlaneFront" class="sp-plane sp-plane-front" dir="ltr">
+                        <span class="sp-plane-tag" aria-hidden="true">03 · UI</span>
+                        <div class="sp-front-head">
+                          <span id="spHeaderTitle" class="sp-title">Study Space</span>
+                          <span id="spDirToggle" class="sp-dir-pill">EN · LTR</span>
+                        </div>
+
+                        <div class="sp-lesson-card">
+                          <div class="sp-lesson-art" aria-hidden="true">
+                            <!-- Crisp Desktop -> Phone responsive rearrangement illustration -->
+                            <svg class="sp-resp-svg" viewBox="0 0 212 68" fill="none">
+                              <rect x="4" y="8" width="102" height="52" rx="6" class="sp-art-frame" />
+                              <line x1="4" y1="20" x2="106" y2="20" class="sp-art-rule" />
+                              <circle cx="13" cy="14" r="2" fill="#d6b56d" />
+                              <circle cx="20" cy="14" r="2" fill="#8d7857" />
+                              <rect x="12" y="27" width="54" height="25" rx="3" class="sp-art-block-a" />
+                              <rect x="72" y="27" width="26" height="11" rx="2" class="sp-art-block-b" />
+                              <rect x="72" y="42" width="26" height="10" rx="2" class="sp-art-block-b" />
+
+                              <path d="M116 34 H136 M131 28 L137 34 L131 40" class="sp-art-arrow" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+                              <rect x="148" y="4" width="52" height="60" rx="8" class="sp-art-frame" />
+                              <rect x="166" y="8" width="16" height="2.5" rx="1.2" fill="#d6b56d" opacity=".7" />
+                              <rect x="155" y="15" width="38" height="20" rx="3" class="sp-art-block-a" />
+                              <rect x="155" y="39" width="38" height="8" rx="2" class="sp-art-block-b" />
+                              <rect x="155" y="50" width="38" height="8" rx="2" class="sp-art-block-b" />
+                            </svg>
+                          </div>
+                          <div class="sp-lesson-copy">
+                            <strong id="spLessonTitle">Responsive layouts</strong>
+                            <span id="spLessonSub">Desktop to mobile</span>
+                          </div>
+                        </div>
+
+                        <div class="sp-selected-row">
+                          <div class="sp-row-meta">
+                            <strong id="spRowTitle">Lesson 1</strong>
+                            <span id="spRowSub">Save to review</span>
+                          </div>
+                          <span id="spRowBadge" class="sp-save-btn">Save</span>
+                        </div>
+
+                        <div class="sp-bottom-nav" aria-label="Illustrative tablet navigation">
+                          <div class="sp-nav-item is-curr">
+                            <i class="fas fa-house" aria-hidden="true"></i>
+                            <span id="spNavHomeLabel">Home</span>
+                          </div>
+                          <div class="sp-nav-item">
+                            <i class="fas fa-book-open" aria-hidden="true"></i>
+                            <span id="spNavLibLabel">Library</span>
+                          </div>
+                          <div id="spNavSaved" class="sp-nav-item sp-nav-saved">
+                            <span class="sp-nav-ico-wrap">
+                              <i class="fas fa-bookmark" aria-hidden="true"></i>
+                              <b id="spSavedCount" class="sp-saved-badge">0</b>
+                            </span>
+                            <span id="spNavSavedLabel">Saved</span>
+                          </div>
+                        </div>
+
+                        <!-- Flying Bookmark Chip -->
+                        <span id="spFlyingBookmark" class="sp-flying-bookmark" aria-hidden="true">
+                          <i class="fas fa-bookmark"></i>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <span class="skills-stage-label">Illustrative UI</span>
+                </div>
+
+                <div class="skills-quick-actions">
+                  <a href="#cyber-lab" class="btn btn-gold-outline skills-action-btn">
+                    <span>Continue to Cyber Lab</span>
+                    <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Optional Full Interactive Explorer (ALL 5 disciplines & 37 entries) -->
+          <div class="skills-explorer-wrap">
+            <button type="button" id="toggleSkillsExplorer" class="skills-explorer-toggle" aria-expanded="false" aria-controls="skillsExplorerDrawer">
+              <span class="toggle-left">
+                <i class="fas fa-diagram-project" aria-hidden="true"></i>
+                <span class="toggle-label">Explore all skills</span>
+              </span>
+              <span class="toggle-right">
+                <span class="toggle-count">5 disciplines · 37 entries</span>
+                <i class="fas fa-chevron-down toggle-chevron" aria-hidden="true"></i>
+              </span>
+            </button>
+
+            <div id="skillsExplorerDrawer" class="skills-explorer-drawer" hidden>
+              <div id="skillsExplorerApp" class="skills-explorer-app">
+                <div class="exp-top-meta">
+                  <span id="explorerTotalMeta">5 disciplines · 37 documented skills</span>
+                  <span class="exp-hint">Manual selection</span>
+                </div>
+                <div id="explorerDiscTabs" class="exp-disc-tabs" role="group" aria-label="Filter skills by discipline"></div>
+                <div class="exp-split">
+                  <div id="explorerSkillList" class="exp-skill-list" role="group" aria-label="Select a documented skill"></div>
+                  <aside id="explorerDetail" class="exp-detail-card" aria-live="polite" aria-label="Selected skill explanation"></aside>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <noscript>
+            <div class="skills-noscript-list">
+              <h3>All 37 Documented Skills (5 Disciplines)</h3>
+              <ul>
+                <li><strong>Web Development (8):</strong> HTML5 (Semantic Markup), CSS3 (Flexbox &amp; CSS Grid), JavaScript (ES6+ &amp; DOM APIs), Responsive Web Design, React (Component Architecture), LocalStorage &amp; Client State, Performance &amp; Web Accessibility, Fetch &amp; REST API Integration.</li>
+                <li><strong>Mobile App Development (8):</strong> Flutter Framework, Dart Programming Language, Cross-Platform Mobile UI, Android APK Build &amp; Testing, Provider State Management, Shared Preferences &amp; Local Caching, Multi-Language Localization (AR/EN), Mobile App Navigation &amp; Routing.</li>
+                <li><strong>Technical Foundations (8):</strong> C &amp; C++ Fundamentals, Python, PHP &amp; Backend Basics, MySQL &amp; Relational DB Design, Linux Essentials &amp; Red Hat SysAdmin, CCNA Networking Concepts, Ethical Hacking &amp; Security Basics, Data Structures &amp; Algorithms.</li>
+                <li><strong>AI-Assisted Workflows (6):</strong> ChatGPT (Code Debugging &amp; Synthesis), Google Gemini (Research &amp; Modeling), Google Antigravity (Agentic Coding), Cursor (AI-Driven Refactoring), Windsurf (Cascade Architecture), DeepSeek (Algorithmic Logic).</li>
+                <li><strong>Workflow &amp; Tooling (7):</strong> Visual Studio Code, Git Version Control, GitHub &amp; GitHub Pages, Chrome &amp; Edge DevTools, Figma (UI Prototyping), NetBeans &amp; Java GUI, PowerShell &amp; Bash Shell.</li>
+              </ul>
+            </div>
+          </noscript>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------------
+           04B. CYBER LAB — COHERENT 3D ISOMETRIC PACKET SCENE + 3 TABS
+      ------------------------------------------------------------------- -->
+      <section id="cyber-lab" class="section cyber-lab" aria-labelledby="cyberLabTitle">
+        <div class="container">
+          <div class="lab-opening">
+            <div class="lab-heading-group">
+              <div class="lab-eyebrow-row">
+                <p class="section-tag"><span class="tag-roman">IV·B</span> <span class="tag-line"></span> Local Security Exhibit</p>
+                <span class="lab-local-badge"><i class="fas fa-lock" aria-hidden="true"></i> Local simulation</span>
+              </div>
+              <h2 id="cyberLabTitle">Where does this <em class="gold-gradient-text">link really go?</em></h2>
+            </div>
+            <p class="lab-story-url" aria-label="Plain-text sample URL https://shop.example.org/orders">
+              <span class="lab-addr-fade">https://</span><span id="labAddrHost" class="ls-host">shop.<span class="ls-base">example.org</span></span><span class="lab-addr-fade">/orders</span>
+            </p>
+          </div>
+
+          <!-- Unified Single-Coordinate-System 3D Isometric Scene -->
+          <div id="labIsoStage" class="lab-iso-stage">
+            <div class="lab-step-pills" aria-hidden="true">
+              <span class="lab-step-pill is-active" data-lstep="0">01 Address</span>
+              <span class="lab-step-pill" data-lstep="1">02 Request</span>
+              <span class="lab-step-pill" data-lstep="2">03 Reply</span>
+              <span class="lab-step-pill" data-lstep="3">04 Received</span>
+            </div>
+
+            <!-- DESKTOP 3D ISOMETRIC SVG (840 x 300 — shared exact port anchors with v5.1 inline client device) -->
+            <svg class="lab-iso-svg lab-iso-desktop" viewBox="0 0 840 300" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="mk51netRim" x2="1" y2=".42"><stop stop-color="#ffedb8"/><stop offset=".45" stop-color="#66513b"/><stop offset=".85" stop-color="#d4ac69"/><stop offset="1" stop-color="#8d7857"/></linearGradient>
+                <linearGradient id="mk51netLid" x2=".22" y2="1"><stop stop-color="#2f2b23"/><stop offset="1" stop-color="#101114"/></linearGradient>
+                <linearGradient id="mk51netAlu" x2="0" y2="1"><stop stop-color="#2a2825"/><stop offset="1" stop-color="#665946"/></linearGradient>
+                <linearGradient id="isoTop" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#2f2a22" />
+                  <stop offset="100%" stop-color="#181715" />
+                </linearGradient>
+                <linearGradient id="isoFront" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#1c1d20" />
+                  <stop offset="100%" stop-color="#0f1012" />
+                </linearGradient>
+                <linearGradient id="isoSide" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#141518" />
+                  <stop offset="100%" stop-color="#0a0b0d" />
+                </linearGradient>
+              </defs>
+
+              <!-- Subtle Floor Plane -->
+              <path d="M36 242 L804 242" stroke="rgba(214,181,109,0.16)" stroke-width="1" />
+
+              <!-- Exact Request (y=160.3) & Reply (y=182.6) Wires mapped from laptop ports (266,156) & (289,187) under translate(14 48) scale(0.72) -->
+              <line x1="205.5" y1="160.3" x2="378" y2="160.3" class="iso-wire iso-wire-req" />
+              <line x1="462" y1="160.3" x2="642" y2="160.3" class="iso-wire iso-wire-req" />
+              <line x1="642" y1="182.6" x2="462" y2="182.6" class="iso-wire iso-wire-rep" />
+              <line x1="378" y1="182.6" x2="222.1" y2="182.6" class="iso-wire iso-wire-rep" />
+              <text x="291.7" y="147" class="iso-wire-lbl">REQUEST →</text>
+              <text x="552" y="147" class="iso-wire-lbl">REQUEST →</text>
+              <text x="552" y="201" class="iso-wire-lbl is-rep">← REPLY</text>
+              <text x="300" y="201" class="iso-wire-lbl is-rep">← REPLY</text>
+
+              <!-- 1. INLINE SVG CLIENT DEVICE (left — exact v5.1 geometry, one dot per port) -->
+              <g class="iso-obj">
+                <g id="isoNetClientSvg" transform="translate(14 48) scale(0.72)">
+                  <ellipse cx="150" cy="197" rx="134" ry="7" fill="#000" opacity=".35"/>
+                  <rect x="40" y="8" width="220" height="145" rx="12" fill="#090a0c" stroke="url(#mk51netRim)" stroke-width="2"/>
+                  <rect x="46" y="15" width="208" height="126" rx="7" fill="url(#mk51netLid)"/>
+                  <circle cx="150" cy="11.8" r="1.6" fill="#aaa088"/>
+                  <g fill="#cba967"><circle cx="60" cy="30" r="2.6"/><circle cx="69" cy="30" r="2.6" opacity=".65"/><circle cx="78" cy="30" r="2.6" opacity=".4"/></g>
+                  <rect x="89" y="21" width="157" height="18" rx="6" fill="#070809" opacity=".68"/>
+                  <path d="M46 45H254" stroke="#484038"/>
+                  <g text-anchor="middle" font-family="Arial,sans-serif">
+                    <text x="167" y="34" font-size="13" fill="#e9dec9" data-host="">shop.example.org</text>
+                    <text id="isoLaptopScreenText" x="150" y="99" font-size="25" font-weight="bold" fill="#ffdf99" data-status="">Sending…</text>
+                  </g>
+                  <path d="M40 148H260L292 191Q294 194 284 194H16Q6 194 8 191Z" fill="url(#mk51netAlu)" stroke="url(#mk51netRim)" stroke-width="1.5"/>
+                  <path d="M55 154H245L259 175H41Z" fill="#0c0c0f" stroke="#80725c"/>
+                  <path d="M59 158H242M56 164H245M51 170H250" stroke="#776d5c" stroke-width="3.5" stroke-dasharray="11 3"/>
+                  <path d="M120 170H180" stroke="#998566" stroke-width="3.5"/>
+                  <path d="M115 178H185L190 190H110Z" fill="#37332e" stroke="#ac966e"/>
+                  <path d="M8 192Q10 194 17 194H283Q290 194 292 192Q291 200 280 200H20Q9 200 8 192Z" fill="url(#mk51netRim)"/>
+                  <path d="M125 194H175L170 197H130Z" fill="#2b241e"/>
+                  <circle data-port="out" cx="266" cy="156" r="4" stroke="#342913" fill="#efc674"/>
+                  <circle data-port="in" cx="289" cy="187" r="4" stroke="#332d29" fill="#fbf6ec"/>
+                </g>
+                <text x="122" y="268" text-anchor="middle" class="iso-label">CLIENT LAPTOP</text>
+                <text x="122" y="285" text-anchor="middle" class="iso-sub">192.0.2.10 · Your browser</text>
+              </g>
+
+              <!-- 2. DIMENSIONAL ROUTER (center — matched metallic rim) -->
+              <g class="iso-obj">
+                <line x1="398" y1="132" x2="394" y2="90" stroke="url(#mk51netRim)" stroke-width="3" stroke-linecap="round" />
+                <line x1="444" y1="132" x2="448" y2="90" stroke="url(#mk51netRim)" stroke-width="3" stroke-linecap="round" />
+                <polygon points="378,144 394,130 476,130 462,144" fill="url(#isoTop)" stroke="url(#mk51netRim)" stroke-width="1.2" />
+                <rect x="378" y="144" width="84" height="58" rx="4" fill="url(#isoFront)" stroke="url(#mk51netRim)" stroke-width="1.5" />
+                <polygon points="462,144 476,130 476,188 462,202" fill="url(#isoSide)" stroke="rgba(214,181,109,0.4)" stroke-width="1" />
+                <circle id="isoRouterLed0" class="iso-led" cx="400" cy="171" r="4.5" />
+                <circle id="isoRouterLed1" class="iso-led" cx="420" cy="171" r="4.5" />
+                <circle id="isoRouterLed2" class="iso-led" cx="440" cy="171" r="4.5" />
+                <rect x="394" y="191" width="52" height="4" rx="2" fill="rgba(214,181,109,0.2)" />
+                <circle cx="378" cy="160.3" r="3.6" class="iso-port" />
+                <circle cx="462" cy="160.3" r="3.6" class="iso-port" />
+                <circle cx="462" cy="182.6" r="3.6" class="iso-port is-rep" />
+                <circle cx="378" cy="182.6" r="3.6" class="iso-port is-rep" />
+                <text x="424" y="268" text-anchor="middle" class="iso-label">ROUTER</text>
+                <text x="424" y="285" text-anchor="middle" class="iso-sub">198.51.100.1</text>
+              </g>
+
+              <!-- 3. DIMENSIONAL SERVER RACK (right — matched metallic rim) -->
+              <g class="iso-obj">
+                <polygon points="642,74 666,58 762,58 738,74" fill="url(#isoTop)" stroke="url(#mk51netRim)" stroke-width="1.2" />
+                <rect x="642" y="74" width="96" height="140" rx="4" fill="url(#isoFront)" stroke="url(#mk51netRim)" stroke-width="1.5" />
+                <polygon points="738,74 762,58 762,198 738,214" fill="url(#isoSide)" stroke="rgba(214,181,109,0.4)" stroke-width="1" />
+                <rect x="654" y="88" width="72" height="28" rx="3" fill="#0d0e11" stroke="rgba(214,181,109,0.32)" />
+                <circle id="isoRackLed0" class="iso-led" cx="668" cy="102" r="4.5" />
+                <line x1="682" y1="102" x2="716" y2="102" stroke="rgba(214,181,109,0.35)" stroke-width="3" stroke-linecap="round" />
+
+                <rect x="654" y="128" width="72" height="28" rx="3" fill="#0d0e11" stroke="rgba(214,181,109,0.32)" />
+                <circle id="isoRackLed1" class="iso-led" cx="668" cy="142" r="4.5" />
+                <line x1="682" y1="142" x2="716" y2="142" stroke="rgba(214,181,109,0.35)" stroke-width="3" stroke-linecap="round" />
+
+                <rect x="654" y="168" width="72" height="28" rx="3" fill="#0d0e11" stroke="rgba(214,181,109,0.32)" />
+                <circle id="isoRackLed2" class="iso-led" cx="668" cy="182" r="4.5" />
+                <line x1="682" y1="182" x2="716" y2="182" stroke="rgba(214,181,109,0.35)" stroke-width="3" stroke-linecap="round" />
+
+                <circle cx="642" cy="160.3" r="3.6" class="iso-port" />
+                <circle cx="642" cy="182.6" r="3.6" class="iso-port is-rep" />
+                <text x="698" y="268" text-anchor="middle" class="iso-label">SERVER</text>
+                <text x="698" y="285" text-anchor="middle" class="iso-sub is-host">shop.example.org</text>
+              </g>
+
+              <!-- Moving Packets (single shared coordinate space) -->
+              <circle id="isoReqPacket" class="iso-packet-req" cx="205.5" cy="160.3" r="6.5" />
+              <circle id="isoRepPacket" class="iso-packet-rep" cx="642" cy="182.6" r="6.5" />
+            </svg>
+
+            <!-- MOBILE VERTICAL 3D SVG (320 x 500 — inline client laptop + recomputed port paths) -->
+            <svg class="lab-iso-svg lab-iso-mobile" viewBox="0 0 320 500" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="mk51mobRim" x2="1" y2=".42"><stop stop-color="#ffedb8"/><stop offset=".45" stop-color="#66513b"/><stop offset=".85" stop-color="#d4ac69"/><stop offset="1" stop-color="#8d7857"/></linearGradient>
+                <linearGradient id="mk51mobLid" x2=".22" y2="1"><stop stop-color="#2f2b23"/><stop offset="1" stop-color="#101114"/></linearGradient>
+                <linearGradient id="mk51mobAlu" x2="0" y2="1"><stop stop-color="#2a2825"/><stop offset="1" stop-color="#665946"/></linearGradient>
+              </defs>
+              <!-- Orthogonal wires from mapped ports of translate(66 20) scale(0.62): out=(230.9,116.7), in=(245.2,135.9) -->
+              <path d="M 230.9 116.7 H 264 V 180 H 146 V 222" class="iso-wire iso-wire-req" fill="none" />
+              <line x1="146" y1="290" x2="146" y2="362" class="iso-wire iso-wire-req" />
+              <line x1="174" y1="362" x2="174" y2="290" class="iso-wire iso-wire-rep" />
+              <path d="M 174 222 V 192 H 280 V 135.9 H 245.2" class="iso-wire iso-wire-rep" fill="none" />
+
+              <!-- Inline Client Laptop (top) -->
+              <g id="isoMobClientSvg" transform="translate(66 20) scale(0.62)">
+                <ellipse cx="150" cy="197" rx="134" ry="7" fill="#000" opacity=".35"/>
+                <rect x="40" y="8" width="220" height="145" rx="12" fill="#090a0c" stroke="url(#mk51mobRim)" stroke-width="2"/>
+                <rect x="46" y="15" width="208" height="126" rx="7" fill="url(#mk51mobLid)"/>
+                <circle cx="150" cy="11.8" r="1.6" fill="#aaa088"/>
+                <g fill="#cba967"><circle cx="60" cy="30" r="2.6"/><circle cx="69" cy="30" r="2.6" opacity=".65"/><circle cx="78" cy="30" r="2.6" opacity=".4"/></g>
+                <rect x="89" y="21" width="157" height="18" rx="6" fill="#070809" opacity=".68"/>
+                <path d="M46 45H254" stroke="#484038"/>
+                <g text-anchor="middle" font-family="Arial,sans-serif">
+                  <text x="167" y="34" font-size="13" fill="#e9dec9" data-host="">shop.example.org</text>
+                  <text id="isoMLaptopScreenText" x="150" y="99" font-size="25" font-weight="bold" fill="#ffdf99" data-status="">Sending…</text>
+                </g>
+                <path d="M40 148H260L292 191Q294 194 284 194H16Q6 194 8 191Z" fill="url(#mk51mobAlu)" stroke="url(#mk51mobRim)" stroke-width="1.5"/>
+                <path d="M55 154H245L259 175H41Z" fill="#0c0c0f" stroke="#80725c"/>
+                <path d="M59 158H242M56 164H245M51 170H250" stroke="#776d5c" stroke-width="3.5" stroke-dasharray="11 3"/>
+                <path d="M120 170H180" stroke="#998566" stroke-width="3.5"/>
+                <path d="M115 178H185L190 190H110Z" fill="#37332e" stroke="#ac966e"/>
+                <path d="M8 192Q10 194 17 194H283Q290 194 292 192Q291 200 280 200H20Q9 200 8 192Z" fill="url(#mk51mobRim)"/>
+                <path d="M125 194H175L170 197H130Z" fill="#2b241e"/>
+                <circle data-port="out" cx="266" cy="156" r="4" stroke="#342913" fill="#efc674"/>
+                <circle data-port="in" cx="289" cy="187" r="4" stroke="#332d29" fill="#fbf6ec"/>
+              </g>
+              <text x="160" y="14" text-anchor="middle" class="iso-label">CLIENT LAPTOP</text>
+
+              <!-- Router (center) -->
+              <g>
+                <polygon points="96,232 110,222 226,222 214,232" fill="#26231e" stroke="url(#mk51mobRim)" stroke-width="1" />
+                <rect x="96" y="232" width="118" height="58" rx="4" fill="#17181b" stroke="url(#mk51mobRim)" stroke-width="1.3" />
+                <circle id="isoMRouterLed0" class="iso-led" cx="134" cy="260" r="4.5" />
+                <circle id="isoMRouterLed1" class="iso-led" cx="155" cy="260" r="4.5" />
+                <circle id="isoMRouterLed2" class="iso-led" cx="176" cy="260" r="4.5" />
+                <text x="234" y="266" class="iso-sub">Router</text>
+                <circle cx="146" cy="222" r="3.6" class="iso-port" />
+                <circle cx="146" cy="290" r="3.6" class="iso-port" />
+                <circle cx="174" cy="290" r="3.6" class="iso-port is-rep" />
+                <circle cx="174" cy="222" r="3.6" class="iso-port is-rep" />
+              </g>
+
+              <!-- Server Rack (bottom) -->
+              <g>
+                <polygon points="88,374 104,362 238,362 224,374" fill="#26231e" stroke="url(#mk51mobRim)" stroke-width="1" />
+                <rect x="88" y="374" width="136" height="90" rx="4" fill="#17181b" stroke="url(#mk51mobRim)" stroke-width="1.3" />
+                <rect x="100" y="384" width="112" height="18" rx="2" fill="#0d0e11" stroke="rgba(214,181,109,0.28)" />
+                <circle id="isoMRackLed0" class="iso-led" cx="114" cy="393" r="4" />
+                <rect x="100" y="410" width="112" height="18" rx="2" fill="#0d0e11" stroke="rgba(214,181,109,0.28)" />
+                <circle id="isoMRackLed1" class="iso-led" cx="114" cy="419" r="4" />
+                <rect x="100" y="436" width="112" height="18" rx="2" fill="#0d0e11" stroke="rgba(214,181,109,0.28)" />
+                <circle id="isoMRackLed2" class="iso-led" cx="114" cy="445" r="4" />
+                <circle cx="146" cy="362" r="3.6" class="iso-port" />
+                <circle cx="174" cy="362" r="3.6" class="iso-port is-rep" />
+                <text x="160" y="486" text-anchor="middle" class="iso-sub is-host">shop.example.org</text>
+              </g>
+
+              <circle id="isoMReqPacket" class="iso-packet-req" cx="230.9" cy="116.7" r="6" />
+              <circle id="isoMRepPacket" class="iso-packet-rep" cx="174" cy="362" r="6" />
+            </svg>
+
+            <div class="lab-iso-footer-row">
+              <span id="labIsoStatusText" class="lab-status-pill" aria-live="polite">Client: shop.example.org · Waiting</span>
+              <p id="labIsoCaption" class="lab-iso-caption" aria-live="polite">Start with the address: shop.example.org identifies the destination service.</p>
+            </div>
+          </div>
+
+          <!-- v5.2 BOUNDED STICKY PRIVACY SCENE: "Can an attacker read the message?" (~300vh usable travel!) -->
+          <div id="labAttackerRunway" class="lab-atk-runway">
+            <div id="labAttackerSticky" class="lab-atk-sticky">
+              <div id="labObserverStage" class="lab-atk-stage" aria-labelledby="labAtkTitle">
+                <div class="lab-atk-header">
+                  <div>
+                    <div class="lab-atk-eyebrow">
+                      <h3 id="labAtkTitle">Can an attacker read the message?</h3>
+                      <span class="lab-local-badge"><i class="fas fa-lock" aria-hidden="true"></i> Local simulation</span>
+                    </div>
+                  </div>
+                  <div class="lab-obs-modes" role="group" aria-label="Jump to message privacy outcome">
+                    <button type="button" class="lab-obs-pill is-active" data-obs-jump="0.38">Plain text</button>
+                    <button type="button" class="lab-obs-pill" data-obs-jump="0.88">Encrypted</button>
+                  </div>
+                </div>
+
+                <!-- Unified Visual Stage: Sender -> Direct Delivery Route -> Recipient, Attacker on short branch below midpoint -->
+                <div class="lab-atk-scene" id="labAtkScene">
+                  <div class="lab-atk-route-row">
+                    <!-- SENDER -->
+                    <div class="atk-endpoint atk-sender">
+                      <svg class="atk-laptop-svg" viewBox="0 0 300 210" aria-hidden="true" focusable="false">
+                        <defs>
+                          <linearGradient id="mk52sRim" x2="1" y2=".42"><stop stop-color="#ffedb8"/><stop offset=".45" stop-color="#66513b"/><stop offset=".85" stop-color="#d4ac69"/><stop offset="1" stop-color="#8d7857"/></linearGradient>
+                          <linearGradient id="mk52sLid" x2=".22" y2="1"><stop stop-color="#2f2b23"/><stop offset="1" stop-color="#101114"/></linearGradient>
+                          <linearGradient id="mk52sAlu" x2="0" y2="1"><stop stop-color="#2a2825"/><stop offset="1" stop-color="#665946"/></linearGradient>
+                        </defs>
+                        <ellipse cx="150" cy="197" rx="134" ry="7" fill="#000" opacity=".35"/>
+                        <rect x="40" y="8" width="220" height="145" rx="12" fill="#090a0c" stroke="url(#mk52sRim)" stroke-width="2"/>
+                        <rect x="46" y="15" width="208" height="126" rx="7" fill="url(#mk52sLid)"/>
+                        <circle cx="150" cy="11.8" r="1.6" fill="#aaa088"/>
+                        <g fill="#cba967"><circle cx="60" cy="30" r="2.6"/><circle cx="69" cy="30" r="2.6" opacity=".65"/><circle cx="78" cy="30" r="2.6" opacity=".4"/></g>
+                        <path d="M46 45H254" stroke="#484038"/>
+                        <g text-anchor="middle" font-family="Arial,sans-serif">
+                          <text x="150" y="34" font-size="12" fill="#e9dec9">Sender</text>
+                          <text id="atkSenderScreen" x="150" y="99" font-size="25" font-weight="bold" fill="#ffdf99">Meet at 6</text>
+                        </g>
+                        <path d="M40 148H260L292 191Q294 194 284 194H16Q6 194 8 191Z" fill="url(#mk52sAlu)" stroke="url(#mk52sRim)" stroke-width="1.5"/>
+                        <path d="M55 154H245L259 175H41Z" fill="#0c0c0f" stroke="#80725c"/>
+                        <path d="M59 158H242M56 164H245M51 170H250" stroke="#776d5c" stroke-width="3.5" stroke-dasharray="11 3"/>
+                        <path d="M120 170H180" stroke="#998566" stroke-width="3.5"/>
+                        <path d="M115 178H185L190 190H110Z" fill="#37332e" stroke="#ac966e"/>
+                        <path d="M8 192Q10 194 17 194H283Q290 194 292 192Q291 200 280 200H20Q9 200 8 192Z" fill="url(#mk52sRim)"/>
+                        <circle cx="266" cy="156" r="4" stroke="#342913" fill="#efc674"/>
+                      </svg>
+                      <span class="atk-node-label">Sender</span>
+                    </div>
+
+                    <!-- DIRECT DELIVERY PATH (Packet travels 0..1 symmetrically; branch tap at 0.50!) -->
+                    <div class="atk-path-wrap" aria-hidden="true">
+                      <span class="atk-mode-tag" id="atkModeTag">Plain text</span>
+                      <div class="atk-track">
+                        <span class="atk-tap-node"></span>
+                        <span id="atkTraveller" class="atk-packet is-plain">
+                          <i id="atkPacketLock" class="fas fa-lock" hidden></i>
+                          <span id="atkPacketText">Meet at 6</span>
+                        </span>
+                      </div>
+                      <span class="atk-branch-stem"></span>
+                    </div>
+
+                    <!-- RECIPIENT -->
+                    <div class="atk-endpoint atk-recipient">
+                      <svg class="atk-laptop-svg" viewBox="0 0 300 210" aria-hidden="true" focusable="false">
+                        <defs>
+                          <linearGradient id="mk52rRim" x2="1" y2=".42"><stop stop-color="#ffedb8"/><stop offset=".45" stop-color="#66513b"/><stop offset=".85" stop-color="#d4ac69"/><stop offset="1" stop-color="#8d7857"/></linearGradient>
+                          <linearGradient id="mk52rLid" x2=".22" y2="1"><stop stop-color="#2f2b23"/><stop offset="1" stop-color="#101114"/></linearGradient>
+                          <linearGradient id="mk52rAlu" x2="0" y2="1"><stop stop-color="#2a2825"/><stop offset="1" stop-color="#665946"/></linearGradient>
+                        </defs>
+                        <ellipse cx="150" cy="197" rx="134" ry="7" fill="#000" opacity=".35"/>
+                        <rect x="40" y="8" width="220" height="145" rx="12" fill="#090a0c" stroke="url(#mk52rRim)" stroke-width="2"/>
+                        <rect x="46" y="15" width="208" height="126" rx="7" fill="url(#mk52rLid)"/>
+                        <circle cx="150" cy="11.8" r="1.6" fill="#aaa088"/>
+                        <g fill="#cba967"><circle cx="60" cy="30" r="2.6"/><circle cx="69" cy="30" r="2.6" opacity=".65"/><circle cx="78" cy="30" r="2.6" opacity=".4"/></g>
+                        <path d="M46 45H254" stroke="#484038"/>
+                        <g text-anchor="middle" font-family="Arial,sans-serif">
+                          <text x="150" y="34" font-size="12" fill="#e9dec9">Recipient</text>
+                          <text id="atkRecipientScreen" x="150" y="99" font-size="25" font-weight="bold" fill="#fbf4de">Waiting</text>
+                        </g>
+                        <path d="M40 148H260L292 191Q294 194 284 194H16Q6 194 8 191Z" fill="url(#mk52rAlu)" stroke="url(#mk52rRim)" stroke-width="1.5"/>
+                        <path d="M55 154H245L259 175H41Z" fill="#0c0c0f" stroke="#80725c"/>
+                        <path d="M59 158H242M56 164H245M51 170H250" stroke="#776d5c" stroke-width="3.5" stroke-dasharray="11 3"/>
+                        <path d="M120 170H180" stroke="#998566" stroke-width="3.5"/>
+                        <path d="M115 178H185L190 190H110Z" fill="#37332e" stroke="#ac966e"/>
+                        <path d="M8 192Q10 194 17 194H283Q290 194 292 192Q291 200 280 200H20Q9 200 8 192Z" fill="url(#mk52rRim)"/>
+                        <circle cx="34" cy="156" r="4" stroke="#332d29" fill="#fbf6ec"/>
+                      </svg>
+                      <span class="atk-node-label">Recipient</span>
+                    </div>
+                  </div>
+
+                  <!-- ATTACKER CHARACTER BELOW MIDPOINT ON SHORT SIDE BRANCH -->
+                  <div class="lab-atk-character-row">
+                    <div class="atk-figure-wrap">
+                      <svg id="atkFigureSvg" class="atk-figure-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 156" aria-hidden="true" focusable="false">
+                        <ellipse cx="110" cy="146" rx="102" ry="8" fill="#060709" opacity=".42"/>
+                        <g stroke-linejoin="round" stroke-linecap="round">
+                          <path d="M12 138Q17 102 38 92L73 75H147L182 92Q203 102 208 138Z" fill="#1e2026" stroke="currentColor" stroke-width="2"/>
+                          <path d="M16 133L43 116L57 90L74 125L146 125L163 90L177 116L204 133" fill="#343239"/>
+                          <path d="M51 81Q58 46 77 21Q93 4 110 4Q127 4 143 21Q162 46 169 81L142 110H78Z" fill="#29272b" stroke="currentColor" stroke-width="2.5"/>
+                          <path d="M51 81L78 56L110 23L143 56L169 81L143 95L78 95Z" fill="#15161c"/>
+                          <path d="M110 5Q96 30 81 42L64 62Q76 30 91 19Z" fill="currentColor" opacity=".19"/>
+                          <path d="M69 70Q76 40 110 28Q144 40 151 70L126 98H94Z" fill="#07080c" stroke="currentColor" stroke-width="1.6"/>
+                          <path d="M83 60L101 65M137 60L119 65" stroke="currentColor" stroke-width="3.8"/>
+                          <path d="M87 75L110 70L133 75L123 97H97Z" fill="#23242a"/>
+                          <path d="M51 81L74 93M169 81L146 93" stroke="currentColor" stroke-width="2"/>
+                          <path d="M52 85H168Q175 85 174 92L166 139H54L46 92Q45 85 52 85Z" fill="#111319" stroke="currentColor" stroke-width="2.2"/>
+                          <path d="M53 90H162L70 134H60Z" fill="#ffffff" opacity=".05"/>
+                          <g fill="none" stroke="currentColor" stroke-width="2.4">
+                            <path d="M91 112Q110 92 129 112Q110 132 91 112Z"/>
+                            <circle cx="110" cy="112" r="5" fill="currentColor"/>
+                          </g>
+                          <path d="M33 139H187L179 146H41Z" fill="#353334" stroke="currentColor" stroke-width="2"/>
+                          <path d="M96 140H124" stroke="#0a0b0f" stroke-width="3"/>
+                        </g>
+                      </svg>
+                      <span class="atk-node-label atk-char-label">Attacker</span>
+                    </div>
+
+                    <div id="atkBubble" class="atk-bubble" aria-label="What the attacker sees">
+                      <span class="atk-bubble-kicker">Attacker sees</span>
+                      <strong id="atkBubbleValue"><i id="atkBubbleLock" class="fas fa-lock" hidden></i> <span id="atkBubbleText">Waiting…</span></strong>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Stable reserved caption height (zero layout jumping) -->
+                <div class="lab-atk-caption-slot">
+                  <p id="atkCaption" class="lab-atk-caption">“Meet at 6” starts on the sender. Both screens wait.</p>
+                  <span id="atkLiveAnnounce" class="sr-only" aria-live="polite"></span>
+                </div>
+
+                <!-- Compact final side-by-side comparison (reserved slot prevents layout jump; hidden visually & semantically until 76-100%) -->
+                <div id="atkFinalCompare" class="lab-atk-compare" aria-hidden="true">
+                  <div class="atk-cmp-pill is-plain">
+                    <span>Plain text:</span> Attacker reads <strong>“Meet at 6”</strong>
+                  </div>
+                  <div class="atk-cmp-pill is-enc">
+                    <span><i class="fas fa-lock" aria-hidden="true"></i> Encrypted:</span> Attacker sees <strong>“Content hidden”</strong> · Recipient reads <strong>“Meet at 6”</strong>
+                  </div>
+                </div>
+
+                <!-- Reduced Motion / Very Short Screen / No-JS Static Both-Outcomes Fallback -->
+                <div class="lab-atk-static">
+                  <div class="obs-red-card is-plain">
+                    <span class="obs-red-tag">Plain text</span>
+                    <p><strong>Sender:</strong> Meet at 6</p>
+                    <p><strong>Attacker:</strong> Meet at 6 <em>(readable)</em></p>
+                    <p><strong>Recipient:</strong> Meet at 6</p>
+                    <p class="atk-red-note">Without encryption, the attacker can read the message.</p>
+                  </div>
+                  <div class="obs-red-card is-enc">
+                    <span class="obs-red-tag"><i class="fas fa-lock" aria-hidden="true"></i> Encrypted</span>
+                    <p><strong>Sender:</strong> Sealed envelope</p>
+                    <p><strong>Attacker:</strong> Traffic seen · <em>Content hidden</em></p>
+                    <p><strong>Recipient:</strong> Meet at 6</p>
+                    <p class="atk-red-note">With encryption, the attacker sees traffic but can’t read this message.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resolve to Verified Study + Explore all 9 studies -->
+          <div class="lab-resolved-bar">
+            <div>
+              <span class="resolved-tag">Related Study</span>
+              <h3>SecureScan URL Risk Evaluator</h3>
+            </div>
+            <div class="resolved-actions">
+              <button type="button" class="btn btn-primary lab-open-btn project-open-trigger" data-project-id="secure-scan">
+                <span>View details</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </button>
+              <button type="button" id="exploreAllStudiesBtn" class="btn btn-gold-outline lab-open-btn">
+                <span>Explore all 9 studies</span>
+                <i class="fas fa-terminal" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Optional Accessible Interactive Views (preserved) -->
+          <div class="lab-stage-shell" aria-label="Optional interactive Cyber Lab views">
+            <div id="labStageTabs" class="lab-tabs" role="tablist" aria-label="Cyber Lab exhibits">
+              <button type="button" id="tab-network" class="lab-tab is-active" role="tab" aria-selected="true" aria-controls="panel-network" tabindex="0">
+                <i class="fas fa-diagram-project" aria-hidden="true"></i>
+                <span>Network</span>
+              </button>
+              <button type="button" id="tab-links" class="lab-tab" role="tab" aria-selected="false" aria-controls="panel-links" tabindex="-1">
+                <i class="fas fa-link" aria-hidden="true"></i>
+                <span>Link awareness</span>
+              </button>
+              <button type="button" id="tab-console" class="lab-tab" role="tab" aria-selected="false" aria-controls="panel-console" tabindex="-1">
+                <i class="fas fa-terminal" aria-hidden="true"></i>
+                <span>Project console</span>
+              </button>
+            </div>
+
+            <div id="panel-network" class="lab-panel is-active" role="tabpanel" aria-labelledby="tab-network">
+              <div class="lab-net-selector-wrap">
+                <div class="lab-net-devices" role="group" aria-label="Select a device from the diagram above">
+                  <button type="button" class="net-node-btn" data-net-node="device" aria-pressed="false">
+                    <span class="net-node-icon"><i class="fas fa-laptop" aria-hidden="true"></i></span>
+                    <strong>Client Laptop</strong>
+                    <span class="net-node-addr">192.0.2.10</span>
+                  </button>
+                  <button type="button" class="net-node-btn is-active" data-net-node="router" aria-pressed="true">
+                    <span class="net-node-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></span>
+                    <strong>Edge Router</strong>
+                    <span class="net-node-addr">198.51.100.1</span>
+                  </button>
+                  <button type="button" class="net-node-btn" data-net-node="service" aria-pressed="false">
+                    <span class="net-node-icon"><i class="fas fa-server" aria-hidden="true"></i></span>
+                    <strong>App Service</strong>
+                    <span class="net-node-addr">shop.example.org</span>
+                  </button>
+                </div>
+                <div class="lab-explain-card" aria-live="polite">
+                  <span class="lab-card-label">Diagram reference · Defensive role</span>
+                  <h3 id="netConceptTitle">Edge Router / Gateway</h3>
+                  <p id="netConceptMeta" class="lab-explain-meta">Conceptual boundary · 198.51.100.1 (RFC 5737)</p>
+                  <p id="netConceptBody" class="lab-explain-body">Segmentation and policy checks filter unexpected inbound traffic, separate admin paths from public routes, and enforce TLS.</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="panel-links" class="lab-panel" role="tabpanel" aria-labelledby="tab-links" hidden>
+              <div class="lab-links-layout">
+                <div class="lab-url-selector" role="group" aria-label="Select sample URL">
+                  <button type="button" class="url-sample-btn is-active" data-url-id="url-a" aria-pressed="true"><span class="sample-code">A</span><span>Direct subdomain</span></button>
+                  <button type="button" class="url-sample-btn" data-url-id="url-b" aria-pressed="false"><span class="sample-code">B</span><span>Lookalike prefix</span></button>
+                  <button type="button" class="url-sample-btn" data-url-id="url-c" aria-pressed="false"><span class="sample-code">C</span><span>Nested subdomain</span></button>
+                </div>
+                <div class="lab-url-stage" aria-live="polite">
+                  <span class="lab-card-label">Plain-text sample URL (RFC 2606 — non-clickable)</span>
+                  <p class="lab-url-display"><code id="urlSampleDisplay"><span class="url-part-muted">https://</span><mark class="url-part-host">shop.example.org</mark><span class="url-part-muted">/orders</span></code></p>
+                  <ul id="urlSampleChecks" class="lab-check-list"></ul>
+                </div>
+              </div>
+            </div>
+
+            <div id="panel-console" class="lab-panel" role="tabpanel" aria-labelledby="tab-console" hidden>
+              <div class="lab-console-shell">
+                <div class="lab-console-bar">
+                  <div class="console-bar-meta">
+                    <span class="console-title">Cybersecurity &amp; Systems</span>
+                    <span id="labSecurityCount" class="console-count">9 verified studies</span>
+                  </div>
+                  <div class="console-actions" role="group" aria-label="Console actions">
+                    <button type="button" id="consoleListBtn" class="console-act-btn">List projects</button>
+                    <button type="button" id="consoleDetailsBtn" class="console-act-btn">Show details</button>
+                    <button type="button" id="consoleResetBtn" class="console-act-btn is-muted">Reset</button>
+                  </div>
+                </div>
+                <div id="labConsoleOutput" class="lab-console-output" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------------
+           05. PROJECTS — SINGLE BOUNDED STICKY STAGE (6 PRODUCT ACTIONS)
+      ------------------------------------------------------------------- -->
+      <section id="projects" class="section projects" aria-labelledby="projectsTitle">
+        <div class="container">
+          <!-- Compact Utility Header (always immediately accessible) -->
+          <div class="projects-compact-top">
+            <div class="projects-top-title">
+              <p class="section-tag"><span class="tag-roman">V</span> <span class="tag-line"></span> Curated Work</p>
+              <h2 id="projectsTitle">Featured <em class="gold-gradient-text">Projects</em></h2>
+            </div>
+
+            <div class="projects-quick-bar">
+              <div class="search-wrap compact-search-wrap">
+                <i class="fas fa-search" aria-hidden="true"></i>
+                <input
+                  id="projectSearch"
+                  type="search"
+                  placeholder="Search all 42 projects (Ma3arf, Flutter, Leaflet...)"
+                  aria-label="Search projects"
+                  autocomplete="off"
+                />
+                <button type="button" id="clearSearchBtn" class="search-clear-btn" aria-label="Clear search" hidden>
+                  <i class="fas fa-xmark" aria-hidden="true"></i>
+                </button>
+              </div>
+              <button type="button" id="browseAllProjectsBtn" class="btn btn-gold-outline projects-top-btn">
+                <span>Browse all <span id="browseAllCount">42</span></span>
+                <i class="fas fa-arrow-down" aria-hidden="true"></i>
+              </button>
+              <button type="button" id="toggleFiltersPanelBtn" class="btn btn-outline projects-top-btn" aria-expanded="false" aria-controls="projectsControlsDrawer">
+                <i class="fas fa-sliders" aria-hidden="true"></i>
+                <span>Filters &amp; Sort</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="sr-only" aria-label="Project inventory metrics">
+            <strong id="projectFeaturedCount">7</strong>
+            <strong id="projectTotalCount">42</strong>
+            <strong id="projectCategoryCount">7</strong>
+            <strong id="projectTechCount">68</strong>
+          </div>
+
+          <div id="projectsControlsDrawer" class="projects-controls-drawer" hidden>
+            <div class="project-toolbar compact-drawer-toolbar">
+              <div class="sort-wrap">
+                <label for="projectSort"><i class="fas fa-arrow-down-short-wide" aria-hidden="true"></i> Sort</label>
+                <select id="projectSort" aria-label="Sort projects">
+                  <option value="featured">Featured First</option>
+                  <option value="newest">Newest First</option>
+                  <option value="oldest">Oldest</option>
+                  <option value="az">A–Z Alphabetical</option>
+                </select>
+              </div>
+            </div>
+            <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+              <button class="filter-btn active" data-filter="all" type="button" role="tab" aria-selected="true">All Projects</button>
+              <button class="filter-btn" data-filter="Web Development" type="button" role="tab" aria-selected="false">Web Development</button>
+              <button class="filter-btn highlight-filter" data-filter="Mobile Applications" type="button" role="tab" aria-selected="false"><i class="fas fa-mobile-screen" aria-hidden="true"></i> Mobile Applications</button>
+              <button class="filter-btn highlight-filter" data-filter="Islamic Applications" type="button" role="tab" aria-selected="false"><i class="fas fa-star-and-crescent" aria-hidden="true"></i> Islamic Applications</button>
+              <button class="filter-btn" data-filter="UI/UX &amp; Interactive Experiences" type="button" role="tab" aria-selected="false">UI/UX &amp; Interactive</button>
+              <button class="filter-btn" data-filter="Tools &amp; Productivity" type="button" role="tab" aria-selected="false">Tools &amp; Productivity</button>
+              <button class="filter-btn" data-filter="Educational Projects" type="button" role="tab" aria-selected="false">Educational Projects</button>
+              <button class="filter-btn" data-filter="Cybersecurity &amp; Systems" type="button" role="tab" aria-selected="false">Cybersecurity</button>
+            </div>
+          </div>
+
+          <div id="projectFilterStatus" class="filter-status-bar" role="status" aria-live="polite" hidden></div>
+          <div id="browseAllBanner" class="browse-all-banner" hidden>
+            <div class="browse-all-banner-info">
+              <strong id="browseAllHeading" tabindex="-1">Browsing all 42 projects</strong>
+              <span>Showing the complete featured and archived collection.</span>
+            </div>
+            <button type="button" id="returnToShowcaseBtn" class="btn btn-outline btn-small">
+              <i class="fas fa-film" aria-hidden="true"></i>
+              <span>Return to Showcase</span>
+            </button>
+          </div>
+
+          <!-- Compact Results Grid (ONLY visible when searching, filtering or sorting) -->
+          <div class="featured-section-title sr-only" id="featuredSectionHeader">
+            <h3>Prime Showcase</h3>
+            <span class="featured-count-badge" id="featuredMatchBadge">7 Product Stories</span>
+          </div>
+          <div id="featuredProjectsGrid" class="projects-grid projects-grid-featured" aria-live="polite" hidden></div>
+
+          <!-- SINGLE BOUNDED STICKY SHOWCASE — 6 PRODUCT-SPECIFIC ACTIONS -->
+          <div id="projectsCinemaRunway" class="projects-cinema-runway" aria-label="Interactive showcase of seven featured projects">
+            <div id="projectsCinemaSticky" class="projects-cinema-sticky">
+              <!-- Top Compact HUD -->
+              <div class="pc-topbar">
+                <div class="pc-chap-nav" role="tablist" aria-label="Featured chapters">
+                  <button type="button" class="pc-chap-btn is-active" data-pc-idx="0" role="tab" aria-selected="true"><span>01</span><span class="pc-tab-name"> Kemet</span></button>
+                  <button type="button" class="pc-chap-btn" data-pc-idx="1" role="tab" aria-selected="false"><span>02</span><span class="pc-tab-name"> MK-Caf</span></button>
+                  <button type="button" class="pc-chap-btn" data-pc-idx="2" role="tab" aria-selected="false"><span>03</span><span class="pc-tab-name"> Ma3arf</span></button>
+                  <button type="button" class="pc-chap-btn" data-pc-idx="3" role="tab" aria-selected="false"><span>04</span><span class="pc-tab-name"> YAM</span></button>
+                  <button type="button" class="pc-chap-btn" data-pc-idx="4" role="tab" aria-selected="false"><span>05</span><span class="pc-tab-name"> Files</span></button>
+                  <button type="button" class="pc-chap-btn" data-pc-idx="5" role="tab" aria-selected="false"><span>06</span><span class="pc-tab-name"> Shaaban</span></button>
+                  <button type="button" class="pc-chap-btn" data-pc-idx="6" role="tab" aria-selected="false"><span>07</span><span class="pc-tab-name"> Footprint</span></button>
+                </div>
+                <div class="pc-controls">
+                  <span id="pcCounter" class="pc-counter">01 / 07</span>
+                  <button type="button" id="pcPrevBtn" class="pc-arrow-btn" aria-label="Previous featured project" disabled><i class="fas fa-arrow-left" aria-hidden="true"></i></button>
+                  <button type="button" id="pcNextBtn" class="pc-arrow-btn" aria-label="Next featured project"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                  <button type="button" id="pcSkipToBanner" class="pc-skip-btn">Archive <i class="fas fa-arrow-down" aria-hidden="true"></i></button>
+                </div>
+                <div class="pc-progress-track" aria-hidden="true"><span id="pcProgressFill" class="pc-progress-fill"></span></div>
+              </div>
+
+              <!-- Unified Stage Viewport holding all 7 chapters -->
+              <div class="pc-viewport">
+                <span id="pcEdgeSweep" class="pc-edge-sweep" aria-hidden="true"></span>
+
+                <!-- 01 KEMET DIGITAL: Real landing -> geography button -> Esri Satellite map -> Karnak monument Arabic detail panel -->
+                <article class="pc-chapter is-active" data-pc-chapter="0" aria-hidden="false">
+                  <div class="pc-visual-col">
+                    <div id="pcKemetFrame" class="pc-browser-shell pc-kemet-frame">
+                      <picture class="pc-layer" id="pcKemetLanding">
+                        <source srcset="imag/optimized/v51__kemet-landing.webp" type="image/webp" />
+                        <img src="imag/v51/kemet-landing.png" alt="Kemet Digital landing screen with Arabic heading and geography button" width="1280" height="800" loading="eager" decoding="async" />
+                      </picture>
+                      <picture class="pc-layer" id="pcKemetOverview">
+                        <source srcset="imag/optimized/v51__kemet-map-overview.webp" type="image/webp" />
+                        <img src="imag/v51/kemet-map-overview.png" alt="Kemet Digital real satellite map of Egypt with archaeological markers" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <picture class="pc-layer" id="pcKemetKarnak">
+                        <source srcset="imag/optimized/v51__kemet-map-karnak.webp" type="image/webp" />
+                        <img src="imag/v51/kemet-map-karnak.png" alt="Kemet Digital map focused on Luxor with Karnak Temple Arabic detail panel" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <span id="pcKemetPointer" class="pc-pointer" aria-hidden="true"></span>
+                      <span id="pcKemetTapRing" class="pc-tap-ring" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <div class="pc-copy-col">
+                    <span class="pc-kicker">01 · Geography &amp; Heritage</span>
+                    <h3>Kemet Digital — Ancient Egypt Explorer</h3>
+                    <p>Explores monuments, artifacts, and pharaonic dynasties across an interactive GIS map and museum catalog.</p>
+                    <div class="pc-actions">
+                      <button type="button" class="btn btn-primary pc-act-btn project-open-trigger" data-project-id="kemet-digital"><span>View details</span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                      <a href="https://mohamed249k.github.io/Kemet-Digital/" class="btn btn-gold-outline pc-act-btn" target="_blank" rel="noopener noreferrer"><span>Live Demo</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 02 MK-CAF: Full Arabic landing -> Menu card -> + Add (badge 0->1) -> Real open Cart drawer inside same browser -->
+                <article class="pc-chapter" data-pc-chapter="1" aria-hidden="true" inert>
+                  <div class="pc-visual-col">
+                    <div id="pcCafeFrame" class="pc-browser-shell pc-cafe-frame">
+                      <picture class="pc-layer" id="pcCafeLanding">
+                        <source srcset="imag/optimized/v51__mkcaf-landing.webp" type="image/webp" />
+                        <img src="imag/v51/mkcaf-landing.png" alt="MK-Caf Arabic RTL landing page showing Signature Latte EGP 85 and empty cart" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <picture class="pc-layer" id="pcCafeMenu">
+                        <source srcset="imag/optimized/v51__mkcaf-menu.webp" type="image/webp" />
+                        <img src="imag/v51/mkcaf-menu.png" alt="MK-Caf menu showing Signature Latte card at 85 EGP with add button" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <picture class="pc-layer" id="pcCafeAdded">
+                        <source srcset="imag/optimized/v51__mkcaf-added.webp" type="image/webp" />
+                        <img src="imag/v51/mkcaf-added.png" alt="MK-Caf after adding Signature Latte with cart badge at 1 and confirmation toast" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <picture class="pc-layer" id="pcCafeCart">
+                        <source srcset="imag/optimized/v51__mkcaf-cart.webp" type="image/webp" />
+                        <img src="imag/v51/mkcaf-cart.png" alt="MK-Caf open shopping cart showing Signature Latte Medium qty 1 and EGP 95 subtotal" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <span id="pcCafePointer" class="pc-pointer" aria-hidden="true"></span>
+                      <span id="pcCafeTapRing" class="pc-tap-ring" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <div class="pc-copy-col">
+                    <span class="pc-kicker">02 · Specialty Café Storefront</span>
+                    <h3>MK-Caf Web Application</h3>
+                    <p>Browses 40+ beverages with live search, client-side cart totals, checkout validation, and localStorage persistence.</p>
+                    <p class="pc-factual-note">Card: EGP 85 · Live cart default size: Medium (EGP 95).</p>
+                    <div class="pc-actions">
+                      <button type="button" class="btn btn-primary pc-act-btn project-open-trigger" data-project-id="mk-caf-app" tabindex="-1"><span>View details</span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                      <a href="https://mohamed249k.github.io/MK-Caf-web-application./" class="btn btn-gold-outline pc-act-btn" target="_blank" rel="noopener noreferrer" tabindex="-1"><span>Live Demo</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 03 MA3ARF: Coherent single sequence — authentic original web screen -> controls cover completely -> switch to learning/15 -> home app settles -->
+                <article class="pc-chapter" data-pc-chapter="2" aria-hidden="true" inert>
+                  <div class="pc-visual-col">
+                    <div class="pc-ma3arf-stage" dir="rtl">
+                      <div id="pcMa3arfWeb" class="pc-ma3arf-web pc-m3-frame">
+                        <div id="pcMa3arfShot" class="pc-m3-shot-layer">
+                          <picture>
+                            <source srcset="imag/optimized/arch-showcase__ma3arf-web-quiz.webp" type="image/webp" />
+                            <img src="imag/arch-showcase/ma3arf-web-quiz.png" alt="Ma3arf authentic original Arabic RTL quiz setup screen showing Challenge Mode and 10 questions" width="1024" height="640" loading="lazy" decoding="async" />
+                          </picture>
+                        </div>
+                        <div id="pcMa3arfControls" class="pc-m3-controls" aria-label="Ma3arf quiz customization options">
+                          <span class="pc-m3-heading">تخصيص جلسة الاختبار والتعلم</span>
+                          <div class="pc-m3-modes">
+                            <span id="pcMa3arfModeInd" class="pc-m3-ind" aria-hidden="true"></span>
+                            <span id="pcMa3arfChal" class="pc-m3-opt is-sel">وضع التحدّي</span>
+                            <span id="pcMa3arfLearn" class="pc-m3-opt">وضع التعلّم</span>
+                          </div>
+                          <div class="pc-m3-counts">
+                            <span id="pcMa3arfQ10" class="pc-m3-chip is-sel">10 أسئلة</span>
+                            <span id="pcMa3arfQ15" class="pc-m3-chip">15 سؤالاً</span>
+                          </div>
+                          <p class="pc-m3-note" id="pcMa3arfNote">وضع التحدّي · 10 أسئلة</p>
+                        </div>
+                      </div>
+                      <div id="pcMa3arfPhone" class="pc-ma3arf-phone">
+                        <picture>
+                          <source srcset="imag/optimized/arch-showcase__ma3arf-mobile-home.webp" type="image/webp" />
+                          <img src="imag/arch-showcase/ma3arf-mobile-home.png" alt="Ma3arf mobile home screen with cited daily Islamic fact" width="474" height="1024" loading="lazy" decoding="async" />
+                        </picture>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pc-copy-col">
+                    <span class="pc-kicker">03 · Web &amp; Google Play · RTL</span>
+                    <h3>Ma3arf — Islamic Knowledge (مَعارِف)</h3>
+                    <p>Offline, ad-free Arabic RTL learning platform with 800 web questions, daily cited facts, and Google Play release.</p>
+                    <div class="pc-actions">
+                      <button type="button" class="btn btn-primary pc-act-btn project-open-trigger" data-project-id="ma3arf" tabindex="-1"><span>View details</span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                      <a href="https://mohamed249k.github.io/Ma3arf/" class="btn btn-gold-outline pc-act-btn" target="_blank" rel="noopener noreferrer" tabindex="-1"><span>Explore Web App</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                      <a href="https://play.google.com/store/apps/details?id=com.mohamedkaram.ma3arf" class="btn btn-outline pc-act-btn" target="_blank" rel="noopener noreferrer" tabindex="-1"><i class="fab fa-google-play" aria-hidden="true"></i><span>Google Play</span></a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 04 YAM SEAFOOD: Real phone gallery swap (verified 2nd thumbnail flies into main image) -->
+                <article class="pc-chapter" data-pc-chapter="3" aria-hidden="true" inert>
+                  <div class="pc-visual-col">
+                    <div class="pc-yam-stage">
+                      <div class="pc-yam-phone">
+                        <picture>
+                          <source srcset="imag/optimized/arch-showcase__yam-mobile-product.webp" type="image/webp" />
+                          <img src="imag/arch-showcase/yam-mobile-product.png" alt="YAM Seafood responsive product screen for Local Gazzaz Shrimp EGP 1,750" width="456" height="1024" loading="lazy" decoding="async" />
+                        </picture>
+                        <!-- Main swapped second photo overlay -->
+                        <div id="pcYamMainSwap" class="pc-yam-main-swap" aria-hidden="true">
+                          <img src="imag/optimized/motion-rebuild__yam-shrimp-thumb2.webp" alt="" width="126" height="126" loading="lazy" decoding="async" />
+                        </div>
+                        <!-- Flying 2nd thumbnail -->
+                        <div id="pcYamThumb2" class="pc-yam-thumb2" aria-hidden="true">
+                          <img src="imag/optimized/motion-rebuild__yam-shrimp-thumb2.webp" alt="" width="126" height="126" loading="lazy" decoding="async" />
+                        </div>
+                        <span id="pcYamWeightHighlight" class="pc-yam-weight-ring" aria-hidden="true"></span>
+                      </div>
+                      <span class="pc-badge">Web storefront preview</span>
+                    </div>
+                  </div>
+                  <div class="pc-copy-col">
+                    <span class="pc-kicker">04 · Storefront &amp; Mobile Architecture</span>
+                    <h3>YAM Seafood Mobile Storefront</h3>
+                    <p>Bilingual seafood storefront built with Flutter, Dart, and MultiProvider — paired with a responsive web deployment.</p>
+                    <div class="pc-actions">
+                      <button type="button" class="btn btn-primary pc-act-btn project-open-trigger" data-project-id="yam-seafood-mobile" tabindex="-1"><span>View details</span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                      <a href="https://yamseafood.com/" class="btn btn-gold-outline pc-act-btn" target="_blank" rel="noopener noreferrer" tabindex="-1"><span>Live Storefront (Web)</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 05 SMART FILE MANAGER: Persistent Light Mode workspace -> My Drive -> search Proj -> Project Plan.js selected + details -->
+                <article class="pc-chapter" data-pc-chapter="4" aria-hidden="true" inert>
+                  <div class="pc-visual-col">
+                    <div id="pcSfmFrame" class="pc-browser-shell pc-sfm-frame">
+                      <picture class="pc-layer" id="pcSfmDrive">
+                        <source srcset="imag/optimized/v51__sfm-mydrive.webp" type="image/webp" />
+                        <img src="imag/v51/sfm-mydrive.png" alt="Smart File Manager My Drive showing 15 items in grid view" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <picture class="pc-layer" id="pcSfmProj">
+                        <source srcset="imag/optimized/v51__sfm-proj.webp" type="image/webp" />
+                        <img src="imag/v51/sfm-proj.png" alt="Smart File Manager filtered by Proj showing Project Plan.js and Projects" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <picture class="pc-layer" id="pcSfmSelected">
+                        <source srcset="imag/optimized/v51__sfm-selected.webp" type="image/webp" />
+                        <img src="imag/v51/sfm-selected.png" alt="Smart File Manager showing Project Plan.js selected with details preview and tags" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <span id="pcSfmPointer" class="pc-pointer" aria-hidden="true"></span>
+                      <span id="pcSfmTapRing" class="pc-tap-ring" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <div class="pc-copy-col">
+                    <span class="pc-kicker">05 · Desktop-Style Workspace</span>
+                    <h3>Smart File Manager</h3>
+                    <p>Organizes virtual files inside collapsible folders with breadcrumbs, tag filtering, live search, and localStorage state.</p>
+                    <div class="pc-actions">
+                      <button type="button" class="btn btn-primary pc-act-btn project-open-trigger" data-project-id="smart-file-manager" tabindex="-1"><span>View details</span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                      <a href="https://mohamed249k.github.io/Smart-File-Manager-Web-Desktop-Style-/" class="btn btn-gold-outline pc-act-btn" target="_blank" rel="noopener noreferrer" tabindex="-1"><span>Live Demo</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- 06 ASMAK SHAABAN: Clean restaurant landing -> press Book a Table -> actual empty booking/contact screen (no bilingual toggle on live site) -->
+                <article class="pc-chapter" data-pc-chapter="5" aria-hidden="true" inert>
+                  <div class="pc-visual-col">
+                    <div id="pcShabanFrame" class="pc-browser-shell pc-shaban-frame">
+                      <picture class="pc-layer" id="pcShabanLanding">
+                        <source srcset="imag/optimized/v51__shaban-landing.webp" type="image/webp" />
+                        <img src="imag/v51/shaban-landing.png" alt="Asmak Shaaban Alexandria seafood restaurant landing view" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <picture class="pc-layer" id="pcShabanBooking">
+                        <source srcset="imag/optimized/v51__shaban-booking.webp" type="image/webp" />
+                        <img src="imag/v51/shaban-booking.png" alt="Asmak Shaaban empty booking and contact form screen" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <span id="pcShabanPointer" class="pc-pointer" aria-hidden="true"></span>
+                      <span id="pcShabanTapRing" class="pc-tap-ring" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <div class="pc-copy-col">
+                    <span class="pc-kicker">06 · Client Restaurant Delivery</span>
+                    <h3>Asmak Shaaban Platform</h3>
+                    <p>Production client site for an Alexandria seafood restaurant with seafood menu, gallery, and table-booking form.</p>
+                    <div class="pc-actions">
+                      <button type="button" class="btn btn-primary pc-act-btn project-open-trigger" data-project-id="shaban-fish-project" tabindex="-1"><span>View details</span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                      <a href="https://elmohammady.github.io/Shaban-Fish/" class="btn btn-gold-outline pc-act-btn" target="_blank" rel="noopener noreferrer" tabindex="-1"><span>Live Demo</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
+                  </div>
+                </article>
+                <!-- 07 DIGITAL FOOTPRINT LEAK SIMULATOR (fictional Demo User inputs, dark navy + cyan strictly inside viewport) -->
+                <article class="pc-chapter" data-pc-chapter="6" aria-hidden="true" inert>
+                  <div class="pc-visual-col">
+                    <div id="pcFpFrame" class="pc-browser-shell pc-fp-frame" dir="rtl">
+                      <!-- 0–15%: Empty real Arabic form -->
+                      <picture class="pc-layer" id="pcFpInputEmpty">
+                        <source srcset="imag/optimized/v52__fp-input-empty.webp" type="image/webp" />
+                        <img src="imag/v52/fp-input-empty.png" alt="Digital Footprint Leak Simulator Arabic input screen" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <!-- 15–35%: Filled fictitious example (Demo User, demo@example.org, demo_profile, city blank) -->
+                      <picture class="pc-layer" id="pcFpInputFilled">
+                        <source srcset="imag/optimized/v52__fp-input-filled.webp" type="image/webp" />
+                        <img src="imag/v52/fp-input-filled.png" alt="Simulation form filled with fictional Demo User data" width="1280" height="800" loading="lazy" decoding="async" />
+                      </picture>
+                      <!-- 35–60%: Real cyan constellation backdrop + anchored animated lines + analysis text -->
+                      <div class="pc-layer pc-fp-analysis" id="pcFpAnalysis" aria-hidden="true">
+                        <img src="imag/optimized/v52__fp-analysis.webp" alt="" width="1280" height="800" loading="lazy" decoding="async" />
+                        <svg class="pc-fp-lines-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+                          <line class="fp-net-edge" x1="30.5" y1="79.7" x2="34.3" y2="64.6" pathLength="1" />
+                          <line class="fp-net-edge" x1="34.3" y1="64.6" x2="35.5" y2="59.8" pathLength="1" />
+                          <line class="fp-net-edge" x1="35.5" y1="59.8" x2="50.0" y2="52.1" pathLength="1" />
+                          <line class="fp-net-edge" x1="50.0" y1="52.1" x2="54.1" y2="51.9" pathLength="1" />
+                          <line class="fp-net-edge" x1="50.0" y1="52.1" x2="43.3" y2="65.8" pathLength="1" />
+                          <line class="fp-net-edge" x1="43.3" y1="65.8" x2="45.0" y2="84.3" pathLength="1" />
+                          <line class="fp-net-edge" x1="54.1" y1="51.9" x2="74.1" y2="84.1" pathLength="1" />
+                          <line class="fp-net-edge" x1="54.1" y1="51.9" x2="85.9" y2="43.6" pathLength="1" />
+                        </svg>
+                        <span id="pcFpAnalysisBadge" class="pc-fp-status-pill">ربط البيانات...</span>
+                      </div>
+                      <!-- 60–100%: Connected 5-card RTL result graph (no overlapping indicator, no invented score!) -->
+                      <div class="pc-layer pc-fp-graph" id="pcFpGraph" aria-hidden="true">
+                        <svg class="pc-fp-graph-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+                          <line x1="80" y1="26" x2="50" y2="50" />
+                          <line x1="20" y1="26" x2="50" y2="50" />
+                          <line x1="80" y1="74" x2="50" y2="50" />
+                          <line x1="20" y1="74" x2="50" y2="50" />
+                        </svg>
+                        <span class="pc-fp-demo-chip">محاكاة توضيحية · بيانات وهمية</span>
+                        <div class="fp-card fp-c-id"><strong>👤 الهوية</strong><span>Demo User</span><span>تطابق للاسم الكامل</span></div>
+                        <div class="fp-card fp-c-pres"><strong>🌐 التواجد الرقمي</strong><span>demo@example.org</span><span>حساب عام افتراضي</span></div>
+                        <div class="fp-card fp-c-exp"><strong>📡 التعرض</strong><span>ربط العناصر معًا</span><span>تقدير محاكى فقط</span></div>
+                        <div class="fp-card fp-c-beh"><strong>🧠 السلوك</strong><span>demo_profile</span><span>إعادة استخدام الاسم</span></div>
+                        <div class="fp-card fp-c-int"><strong>📊 الاهتمامات</strong><span>تقنية ومعلومات</span><span>محتوى محلي افتراضي</span></div>
+                      </div>
+                      <!-- 80–100%: Translucent real "ما هذا؟" disclosure overlay keeping the 5-card graph visibly behind -->
+                      <div class="pc-layer pc-fp-shock" id="pcFpShock" aria-hidden="true">
+                        <div class="pc-fp-shock-box">
+                          <h4>⚠️ هذه ليست بياناتك الحقيقية...</h4>
+                          <p>تعتمد هذه المحاكاة التوضيحية على مدخلات وهمية بسيطة لإظهار كيف يمكن ربط التفاصيل اليومية.</p>
+                          <div class="pc-fp-tips">
+                            <strong>كيف تحمي نفسك؟</strong>
+                            <span>• قلل المعلومات العامة · غيّر أسماء المستخدمين · فعّل 2FA</span>
+                          </div>
+                        </div>
+                      </div>
+                      <span id="pcFpPointer" class="pc-pointer pc-fp-pointer" aria-hidden="true"></span>
+                      <span id="pcFpTapRing" class="pc-tap-ring pc-fp-tap-ring" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <div class="pc-copy-col">
+                    <span class="pc-kicker">07 · Privacy Awareness Simulation</span>
+                    <h3>Digital Footprint Leak Simulator</h3>
+                    <p>See how a few everyday details can form a digital profile. This interactive simulation uses fictional data to explain privacy risks.</p>
+                    <div class="pc-actions">
+                      <button type="button" class="btn btn-primary pc-act-btn project-open-trigger" data-project-id="digital-footprint-leak-simulator" tabindex="-1"><span>View details</span><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                      <a href="https://mohamed249k.github.io/Digital-Footprint-Leak-Simulator/" class="btn btn-gold-outline pc-act-btn" target="_blank" rel="noopener noreferrer" tabindex="-1"><span>Live Demo</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <noscript>
+            <div class="skills-noscript-list">
+              <h3>Featured Projects</h3>
+              <ul>
+                <li><a href="https://mohamed249k.github.io/Kemet-Digital/" target="_blank" rel="noopener noreferrer">Kemet Digital — Ancient Egypt Interactive Explorer</a></li>
+                <li><a href="https://mohamed249k.github.io/MK-Caf-web-application./" target="_blank" rel="noopener noreferrer">MK-Caf Web Application</a></li>
+                <li><a href="https://mohamed249k.github.io/Ma3arf/" target="_blank" rel="noopener noreferrer">Ma3arf (Web)</a> · <a href="https://play.google.com/store/apps/details?id=com.mohamedkaram.ma3arf" target="_blank" rel="noopener noreferrer">Google Play</a></li>
+                <li><a href="https://yamseafood.com/" target="_blank" rel="noopener noreferrer">YAM Seafood Mobile Storefront (Web)</a></li>
+                <li><a href="https://mohamed249k.github.io/Smart-File-Manager-Web-Desktop-Style-/" target="_blank" rel="noopener noreferrer">Smart File Manager</a></li>
+                <li><a href="https://elmohammady.github.io/Shaban-Fish/" target="_blank" rel="noopener noreferrer">Asmak Shaaban Restaurant Platform</a></li>
+                <li><a href="https://mohamed249k.github.io/Digital-Footprint-Leak-Simulator/" target="_blank" rel="noopener noreferrer">Digital Footprint Leak Simulator</a></li>
+              </ul>
+            </div>
+          </noscript>
+
+          <!-- Projects Hub Prominent Feature Banner -->
+          <div id="projectsHubBanner" class="projects-hub-banner spotlight-card reveal">
+            <div class="hub-banner-grid-bg" aria-hidden="true"></div>
+            <div class="hub-banner-content">
+              <div class="hub-banner-badge">
+                <i class="fas fa-layer-group" aria-hidden="true"></i> Official Projects Hub
+              </div>
+              <h3 class="hub-banner-title">More Projects. More Experiments. <em class="gold-gradient-text">More to Explore.</em></h3>
+              <p class="hub-banner-desc">
+                Explore my complete collection of projects across different technologies, experiments, and development fields.
+              </p>
+              <div class="hub-banner-metrics">
+                <span><i class="fas fa-check-circle" aria-hidden="true"></i> 40+ Documented Projects</span>
+                <span><i class="fas fa-check-circle" aria-hidden="true"></i> Web, Mobile &amp; Cybersecurity</span>
+                <span><i class="fas fa-check-circle" aria-hidden="true"></i> Live GitHub Deployments</span>
+              </div>
+              <div class="hub-banner-actions">
+                <a
+                  href="https://mohamed249k.github.io/Projects-Hub/"
+                  class="btn btn-primary btn-large hub-cta-btn magnetic"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Projects Hub in new tab"
+                >
+                  <span>Explore All Projects</span>
+                  <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-outline"
+                  id="toggleArchiveSectionBtn"
+                  aria-expanded="false"
+                  aria-controls="projectArchiveSectionWrapper"
+                >
+                  <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                  <span>Browse Complete Archive Grid</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- In-Page Smooth Collapsible Archive Grid (CSS grid-template-rows: 0fr -> 1fr) -->
+          <div id="projectArchiveSectionWrapper" class="archive-section-wrapper" aria-hidden="true" inert>
+            <div class="archive-section-inner">
+              <div class="archive-section-header">
+                <div>
+                  <p class="section-tag small">Complete Archive</p>
+                  <h3>All Remaining Projects (<span id="projectArchiveCount">35</span>)</h3>
+                </div>
+              </div>
+
+              <div id="projectArchiveGrid" class="projects-grid projects-grid-archive" aria-live="polite"></div>
+
+              <div class="archive-actions">
+                <button id="loadMoreArchiveBtn" class="btn btn-outline" type="button">
+                  <i class="fas fa-plus" aria-hidden="true"></i> <span>Load More Projects</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------------
+           06. CERTIFICATIONS SECTION (6 ORIGINAL ITI MAHARA-TECH CREDENTIALS)
+      ------------------------------------------------------------------- -->
+      <div class="closing-thread" aria-hidden="true"></div>
+      <section id="certificates" class="section certificates" aria-labelledby="certsTitle">
+        <div class="container">
+          <div class="certs-header">
+            <p class="section-tag"><span class="tag-roman">VI</span> <span class="tag-line"></span> ITI &middot; Mahara-Tech</p>
+            <h2 id="certsTitle">Certificates &amp; <em class="gold-gradient-text">Training</em></h2>
+          </div>
+
+          <ul class="cert-list" id="certificatesGrid" aria-label="Official certifications list"></ul>
+          <noscript>
+            <div class="skills-noscript-list">
+              <h3>All 6 Official Certifications (ITI Mahara-Tech)</h3>
+              <ul>
+                <li><a href="imag/sg2.jpg">Red Hat System Administration — 20/11/2024 (rdBSe12S2B)</a></li>
+                <li><a href="imag/sg22.jpg">Certified Ethical Hacking — 26/11/2024 (RdBST521D6F)</a></li>
+                <li><a href="imag/sh1.jpg">Front-End Programming — 23/11/2024 (RdBST521D6F)</a></li>
+                <li><a href="imag/sh3.jpg">Cyber Security Basics — 25/11/2024 (rdBSe5lk8t)</a></li>
+                <li><a href="imag/sh66.png">Android Applications — 28/10/2026 (RdBSTRE552F)</a></li>
+                <li><a href="imag/sh77.png">Database Fundamentals (SQL) — 10/10/2026 (RdBSTRWQ22)</a></li>
+              </ul>
+            </div>
+          </noscript>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------------
+           07. CONTACT & INQUIRY SECTION
+      ------------------------------------------------------------------- -->
+      <section id="contact" class="section contact" aria-labelledby="contactTitle">
+        <div class="container">
+          <div class="contact-shell spotlight-card reveal">
+            <div class="contact-panel">
+              <p class="section-tag"><span class="tag-roman">VII</span> <span class="tag-line"></span> Let&rsquo;s Connect</p>
+              <h2 id="contactTitle" class="contact-headline"><span class="ch-line"><span class="ch-line-inner">Let’s build something</span></span> <span class="ch-line"><span class="ch-line-inner"><em class="gold-gradient-text ch-iconic">iconic.</em></span></span></h2>
+              <p class="contact-lead">
+                Open to freelance web development projects, mobile application development (Flutter), junior developer roles, and technical collaborations.
+              </p>
+
+              <div class="contact-list">
+                <div class="contact-item-row">
+                  <a href="mailto:mohamedelmagraby35@gmail.com" class="contact-item" aria-label="Email Mohamed Karam">
+                    <div class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+                    <div class="contact-meta">
+                      <span class="contact-label">Email</span>
+                      <strong class="contact-value">mohamedelmagraby35@gmail.com</strong>
+                    </div>
+                  </a>
+                  <button
+                    type="button"
+                    class="copy-chip-btn"
+                    data-copy="mohamedelmagraby35@gmail.com"
+                    data-copy-label="Email address"
+                    aria-label="Copy email address"
+                    title="Copy email"
+                  >
+                    <i class="far fa-copy" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <a href="tel:+201201535709" class="contact-item" aria-label="Call Mohamed Karam">
+                  <div class="contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+                  <div class="contact-meta">
+                    <span class="contact-label">Phone</span>
+                    <strong class="contact-value">01201535709</strong>
+                  </div>
+                </a>
+
+                <a href="https://wa.me/201017325592" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="WhatsApp Chat">
+                  <div class="contact-icon"><i class="fab fa-whatsapp" aria-hidden="true"></i></div>
+                  <div class="contact-meta">
+                    <span class="contact-label">WhatsApp</span>
+                    <strong class="contact-value">01017325592</strong>
+                  </div>
+                </a>
+
+                <div class="contact-item static" aria-label="Location">
+                  <div class="contact-icon"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
+                  <div class="contact-meta">
+                    <span class="contact-label">Location</span>
+                    <strong class="contact-value">Alexandria, Egypt</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="social-links contact-socials" aria-label="Social media links">
+                <a href="https://github.com/mohamed249k" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/mohamed-elmagraby-777925361" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                  <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/mhmdkrm650" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                  <i class="fab fa-instagram" aria-hidden="true"></i>
+                </a>
+                <a href="https://x.com/mohamed54267911" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter" title="X / Twitter">
+                  <svg class="x-logo-svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="form-panel">
+              <form id="contactForm" action="" novalidate aria-label="Contact form">
+                <fieldset id="contactFormFields" class="contact-fieldset" disabled>
+                  <legend class="sr-only">Email draft fields</legend>
+                  <div class="form-row-pair">
+                    <div class="form-row">
+                      <label for="name">Your Name <span class="required-star" aria-hidden="true">*</span></label>
+                      <input id="name" name="name" type="text" placeholder="e.g. Ahmed Hassan" autocomplete="name" required aria-describedby="nameError" />
+                      <span class="field-error" id="nameError" role="alert"></span>
+                    </div>
+
+                    <div class="form-row">
+                      <label for="email">Your Email <span class="required-star" aria-hidden="true">*</span></label>
+                      <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required aria-describedby="emailError" />
+                      <span class="field-error" id="emailError" role="alert"></span>
+                    </div>
+                  </div>
+
+                  <div class="form-row">
+                    <label for="subject">Subject / Project Type <span class="required-star" aria-hidden="true">*</span></label>
+                    <input id="subject" name="subject" type="text" placeholder="e.g. Mobile App / Front-End Project" required aria-describedby="subjectError" />
+                    <span class="field-error" id="subjectError" role="alert"></span>
+                  </div>
+
+                  <div class="form-row">
+                    <label for="message">Message Details <span class="required-star" aria-hidden="true">*</span></label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell me about your project, timeline, or inquiry..." required aria-describedby="messageError"></textarea>
+                    <span class="field-error" id="messageError" role="alert"></span>
+                  </div>
+
+                  <p class="form-helper-note"><i class="fas fa-circle-info" aria-hidden="true"></i> Prepares a draft in your email app — you review and send it directly. Nothing is sent or stored by this site.</p>
+
+                  <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+
+                  <div id="copyFallbackWrap" class="copy-fallback-wrap" hidden>
+                    <label for="copyFallbackText">Clipboard unavailable — select and copy manually:</label>
+                    <textarea id="copyFallbackText" readonly rows="4"></textarea>
+                  </div>
+
+                  <div class="form-actions-row">
+                    <button type="submit" class="btn btn-primary btn-submit">
+                      <i class="fas fa-envelope-open-text" aria-hidden="true"></i>
+                      <span>Open email app</span>
+                    </button>
+                    <button type="button" id="copyMessageBtn" class="btn btn-outline btn-copy-msg">
+                      <i class="far fa-copy" aria-hidden="true"></i>
+                      <span>Copy message</span>
+                    </button>
+                  </div>
+                </fieldset>
+              </form>
+              <noscript>
+                <p class="form-helper-note form-noscript-note">JavaScript is required for the email draft builder. Please use the direct Email, Phone, or WhatsApp links on the left — this form stays disabled without JavaScript so your text is never placed in a URL.</p>
+              </noscript>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================================================================
+         FOOTER
+    ======================================================================= -->
+    <footer class="footer" id="siteFooter" role="contentinfo">
+      <div class="container">
+        <div class="footer-wordmark-wrap" aria-hidden="true">
+          <div class="footer-wordmark" id="footerWordmark">
+            <span>MK DEV</span>
+          </div>
+        </div>
+        <div class="footer-wrap">
+          <div class="footer-left">
+            <p>© 2027 <strong>Mohamed Karam</strong> · <strong>MK Dev</strong></p>
+            <span class="footer-sub">Front-End Developer · Mobile App Developer · IT &amp; Networks Student</span>
+          </div>
+          <div class="footer-right">
+            <a href="#home" id="backToTopLink" class="back-to-top" aria-label="Back to top">
+              <span>Back to top</span>
+              <i class="fas fa-arrow-up" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ======================================================================
+         ACCESSIBLE INTERACTIVE MODALS (WITH PREV/NEXT TRANSITIONS)
+    ======================================================================= -->
+    <!-- Project Details Modal -->
+    <div id="projectModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-backdrop" data-close="true"></div>
+      <div class="modal-panel" tabindex="-1">
+        <div class="modal-topbar">
+          <span class="modal-counter" id="projectModalCounter">01 / 06</span>
+          <div class="modal-topbar-actions">
+            <button type="button" class="modal-nav-btn" id="prevProjectBtn" aria-label="Previous project">
+              <i class="fas fa-arrow-left" aria-hidden="true"></i>
+              <span>Prev</span>
+            </button>
+            <button type="button" class="modal-nav-btn" id="nextProjectBtn" aria-label="Next project">
+              <span>Next</span>
+              <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="modal-close" aria-label="Close project details">
+              <i class="fas fa-xmark" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+        <div class="modal-content" id="projectModalContent">
+          <h3 id="modalTitle" class="sr-only">Project Details</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Certificate Inspection Modal -->
+    <div id="certificateModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+      <div class="modal-backdrop" data-close="true"></div>
+      <div class="modal-panel cert-panel" tabindex="-1">
+        <div class="modal-topbar">
+          <span class="modal-counter" id="certModalCounter">01 / 06</span>
+          <div class="modal-topbar-actions">
+            <button type="button" class="modal-nav-btn" id="prevCertBtn" aria-label="Previous certificate">
+              <i class="fas fa-arrow-left" aria-hidden="true"></i>
+              <span>Prev</span>
+            </button>
+            <button type="button" class="modal-nav-btn" id="nextCertBtn" aria-label="Next certificate">
+              <span>Next</span>
+              <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="modal-close" aria-label="Close certificate inspector">
+              <i class="fas fa-xmark" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+        <div class="modal-content cert-content" id="certModalContent">
+          <h3 id="certModalTitle" class="sr-only">Certificate Details</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightweight Toast Feedback -->
+    <div id="mkToast" class="mk-toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
